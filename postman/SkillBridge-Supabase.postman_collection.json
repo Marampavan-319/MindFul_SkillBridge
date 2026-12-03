@@ -1,0 +1,689 @@
+{
+  "info": {
+    "_postman_id": "4cf26d1b-cc8b-4c3c-a028-baa0e0186c6d",
+    "name": "SkillBridge — Supabase Auth and Data API",
+    "description": "Browser-client integration examples for Supabase Auth REST and PostgREST. Uses environment variables only; no project credentials or captured responses are included. Set up a Supabase project and authorized test account before sending requests.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Sign up (email confirmation may be enabled)",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "apikey", "value": "{{anonKey}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{supabaseUrl}}/auth/v1/signup",
+              "host": ["{{supabaseUrl}}"],
+              "path": ["auth", "v1", "signup"]
+            },
+            "description": "Creates an account according to the project's Auth settings. Email confirmation may mean no session is returned yet."
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Signup returned success or a reported API error', function () {",
+                  "  pm.expect(pm.response.code).to.be.oneOf([200, 201, 400, 422]);",
+                  "});",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const body = pm.response.json();",
+                  "  if (body.access_token) pm.environment.set('accessToken', body.access_token);",
+                  "  if (body.user && body.user.id) pm.environment.set('userId', body.user.id);",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Sign in with password",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "apikey", "value": "{{anonKey}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{supabaseUrl}}/auth/v1/token?grant_type=password",
+              "host": ["{{supabaseUrl}}"],
+              "path": ["auth", "v1", "token"],
+              "query": [{ "key": "grant_type", "value": "password" }]
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Response is a success or a structured auth failure', function () {",
+                  "  pm.expect(pm.response.code).to.be.oneOf([200, 400, 401, 422]);",
+                  "});",
+                  "if (pm.response.code >= 200 && pm.response.code < 300) {",
+                  "  const body = pm.response.json();",
+                  "  pm.expect(body).to.have.property('access_token');",
+                  "  pm.environment.set('accessToken', body.access_token);",
+                  "  if (body.user && body.user.id) pm.environment.set('userId', body.user.id);",
+                  "} else {",
+                  "  pm.test('Auth failure includes a response body', function () { pm.expect(pm.response.text()).not.to.equal(''); });",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Get current user",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "apikey", "value": "{{anonKey}}" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": {
+              "raw": "{{supabaseUrl}}/auth/v1/user",
+              "host": ["{{supabaseUrl}}"],
+              "path": ["auth", "v1", "user"]
+            },
+            "description": "Requires a valid access token saved by Sign in."
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Current user request succeeded', function () { pm.response.to.have.status(200); });",
+                  "if (pm.response.code === 200) {",
+                  "  const body = pm.response.json();",
+                  "  pm.expect(body).to.have.property('id');",
+                  "  pm.expect(body).to.have.property('email');",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Request password reset",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "apikey", "value": "{{anonKey}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{supabaseUrl}}/auth/v1/recover",
+              "host": ["{{supabaseUrl}}"],
+              "path": ["auth", "v1", "recover"]
+            },
+            "description": "Uses configured Supabase email delivery and redirect URL policy."
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Reset request returned a success or API error status', function () {",
+                  "  pm.expect(pm.response.code).to.be.oneOf([200, 400, 422]);",
+                  "});",
+                  "if (pm.response.code >= 400) {",
+                  "  pm.test('Error response is inspectable', function () { pm.expect(pm.response.text()).not.to.equal(''); });",
+                  "}"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PostgREST",
+      "item": [
+        {
+          "name": "Read own profile (RLS applies)",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "apikey", "value": "{{anonKey}}" },
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+              { "key": "Accept", "value": "application/json" }
+            ],
+            "url": {
+              "raw": "{{supabaseUrl}}/rest/v1/profiles?id=eq.{{userId}}&select=id,username,display_name,bio,avatar_path,visibility,discoverable,timezone",
+              "host": ["{{supabaseUrl}}"],
+              "path": ["rest", "v1", "profiles"],
+              "query": [
+                { "key": "id", "value": "eq.{{userId}}" },
+                { "key": "select", "value": "id,username,display_name,bio,avatar_path,visibility,discoverable,timezone" }
+              ]
+            },
+            "description": "Read-only example. It may return an empty array if no profile row exists or RLS filters it."
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Profile read returned success or a reported PostgREST error', function () {",
+                  "  pm.expect(pm.response.code).to.be.oneOf([200, 401, 403, 404]);",
+                  "});",
+                  "if (pm.response.code === 200) {",
+                  "  const body = pm.response.json();",
+                  "  pm.expect(body).to.be.an('array');",
+                  "  if (body.length) pm.expect(body[0]).to.have.property('id');",
+                  "} else {",
+                  "  pm.test('API error response is available for inspection', function () { pm.expect(pm.response.text()).not.to.equal(''); });",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Catalog and discovery",
+          "item": [
+            {
+              "name": "List skill categories",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Accept", "value": "application/json" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/skill_categories?select=id,name,slug&order=name.asc",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "skill_categories"],
+                  "query": [
+                    { "key": "select", "value": "id,name,slug" },
+                    { "key": "order", "value": "name.asc" }
+                  ]
+                },
+                "description": "Catalog read from the migration's exact id/name/slug columns."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "List active skills",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Accept", "value": "application/json" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/skills?select=id,category_id,name,slug,active&active=eq.true&order=name.asc",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "skills"],
+                  "query": [
+                    { "key": "select", "value": "id,category_id,name,slug,active" },
+                    { "key": "active", "value": "eq.true" },
+                    { "key": "order", "value": "name.asc" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "Search discoverable profiles",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Accept", "value": "application/json" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/discoverable_profiles?select=id,username,display_name,bio,avatar_path,timezone&or=(username.ilike.*{{searchTerm}}*,display_name.ilike.*{{searchTerm}}*)&id=neq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "discoverable_profiles"],
+                  "query": [
+                    { "key": "select", "value": "id,username,display_name,bio,avatar_path,timezone" },
+                    { "key": "or", "value": "(username.ilike.*{{searchTerm}}*,display_name.ilike.*{{searchTerm}}*)" },
+                    { "key": "id", "value": "neq.{{userId}}" }
+                  ]
+                },
+                "description": "Uses the migration's restricted discoverable_profiles view; set searchTerm before sending."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            }
+          ]
+        },
+        {
+          "name": "Offered skills (authenticated CRUD)",
+          "item": [
+            {
+              "name": "Create offered skill",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" },
+                  { "key": "Prefer", "value": "return=representation" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"user_id\": \"{{userId}}\",\n  \"skill_id\": \"{{skillId}}\",\n  \"proficiency\": \"{{proficiency}}\",\n  \"description\": \"{{description}}\",\n  \"active\": true\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/offered_skills?select=id,user_id,skill_id,proficiency,description,active",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "offered_skills"],
+                  "query": [{ "key": "select", "value": "id,user_id,skill_id,proficiency,description,active" }]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": [
+                "pm.test('Expected HTTP 201', function () { pm.response.to.have.status(201); });",
+                "if (pm.response.code === 201) { const rows = pm.response.json(); if (Array.isArray(rows) && rows[0]) pm.environment.set('offeredSkillId', rows[0].id); }"
+              ] } }]
+            },
+            {
+              "name": "Read own offered skills",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/offered_skills?select=id,user_id,skill_id,proficiency,description,active&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "offered_skills"],
+                  "query": [
+                    { "key": "select", "value": "id,user_id,skill_id,proficiency,description,active" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "Update offered skill",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" },
+                  { "key": "Prefer", "value": "return=representation" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"proficiency\": \"{{updatedProficiency}}\",\n  \"description\": \"{{updatedDescription}}\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/offered_skills?id=eq.{{offeredSkillId}}&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "offered_skills"],
+                  "query": [
+                    { "key": "id", "value": "eq.{{offeredSkillId}}" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "Delete offered skill",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/offered_skills?id=eq.{{offeredSkillId}}&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "offered_skills"],
+                  "query": [
+                    { "key": "id", "value": "eq.{{offeredSkillId}}" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                },
+                "description": "Destructive test: only run against your own disposable offered-skill row."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 204', function () { pm.response.to.have.status(204); });"] } }]
+            }
+          ]
+        },
+        {
+          "name": "Learning goals (authenticated CRUD)",
+          "item": [
+            {
+              "name": "Create learning goal",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" },
+                  { "key": "Prefer", "value": "return=representation" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"user_id\": \"{{userId}}\",\n  \"skill_id\": \"{{skillId}}\",\n  \"goal\": \"{{goal}}\",\n  \"proficiency\": \"{{targetProficiency}}\",\n  \"active\": true\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/learning_goals?select=id,user_id,skill_id,goal,proficiency,active",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "learning_goals"],
+                  "query": [{ "key": "select", "value": "id,user_id,skill_id,goal,proficiency,active" }]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": [
+                "pm.test('Expected HTTP 201', function () { pm.response.to.have.status(201); });",
+                "if (pm.response.code === 201) { const rows = pm.response.json(); if (Array.isArray(rows) && rows[0]) pm.environment.set('learningGoalId', rows[0].id); }"
+              ] } }]
+            },
+            {
+              "name": "Read own learning goals",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/learning_goals?select=id,user_id,skill_id,goal,proficiency,active&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "learning_goals"],
+                  "query": [
+                    { "key": "select", "value": "id,user_id,skill_id,goal,proficiency,active" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "Update learning goal",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" },
+                  { "key": "Prefer", "value": "return=representation" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"goal\": \"{{updatedGoal}}\",\n  \"proficiency\": \"{{updatedTargetProficiency}}\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/learning_goals?id=eq.{{learningGoalId}}&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "learning_goals"],
+                  "query": [
+                    { "key": "id", "value": "eq.{{learningGoalId}}" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "Delete learning goal",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/learning_goals?id=eq.{{learningGoalId}}&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "learning_goals"],
+                  "query": [
+                    { "key": "id", "value": "eq.{{learningGoalId}}" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                },
+                "description": "Destructive test: only run against your own disposable learning-goal row."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 204', function () { pm.response.to.have.status(204); });"] } }]
+            }
+          ]
+        },
+        {
+          "name": "Exchanges (authenticated RPC and reads)",
+          "item": [
+            {
+              "name": "Create exchange request (atomic RPC)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"p_recipient_id\": \"{{recipientId}}\",\n  \"p_request_message\": \"{{requestMessage}}\",\n  \"p_requested_skill_ids\": {{requestedSkillIds}},\n  \"p_offered_skill_ids\": {{offeredSkillIds}}\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/rpc/create_exchange_request",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "rpc", "create_exchange_request"]
+                },
+                "description": "Set requestedSkillIds/offeredSkillIds to JSON arrays of IDs. Migration requires at least one currently active skill offer from each party; the RPC derives the requester from the authenticated user."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": [
+                "pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });",
+                "if (pm.response.code === 200) { const id = pm.response.json(); if (typeof id === 'string') pm.environment.set('exchangeId', id); }"
+              ] } }]
+            },
+            {
+              "name": "Accept exchange request (RPC)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" }
+                ],
+                "body": { "mode": "raw", "raw": "{\n  \"p_exchange_id\": \"{{exchangeId}}\"\n}", "options": { "raw": { "language": "json" } } },
+                "url": { "raw": "{{supabaseUrl}}/rest/v1/rpc/accept_exchange_request", "host": ["{{supabaseUrl}}"], "path": ["rest", "v1", "rpc", "accept_exchange_request"] },
+                "description": "Use a separate exchange in the requested state. Do not run multiple transition requests against one exchange."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('RPC success status', function () { pm.expect([200, 204]).to.include(pm.response.code); });"] } }]
+            },
+            {
+              "name": "Reject exchange request (RPC)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" }
+                ],
+                "body": { "mode": "raw", "raw": "{\n  \"p_exchange_id\": \"{{exchangeId}}\"\n}", "options": { "raw": { "language": "json" } } },
+                "url": { "raw": "{{supabaseUrl}}/rest/v1/rpc/reject_exchange_request", "host": ["{{supabaseUrl}}"], "path": ["rest", "v1", "rpc", "reject_exchange_request"] },
+                "description": "Use a separate exchange in the requested state. Do not run multiple transition requests against one exchange."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('RPC success status', function () { pm.expect([200, 204]).to.include(pm.response.code); });"] } }]
+            },
+            {
+              "name": "Cancel exchange request (RPC)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" }
+                ],
+                "body": { "mode": "raw", "raw": "{\n  \"p_exchange_id\": \"{{exchangeId}}\"\n}", "options": { "raw": { "language": "json" } } },
+                "url": { "raw": "{{supabaseUrl}}/rest/v1/rpc/cancel_exchange_request", "host": ["{{supabaseUrl}}"], "path": ["rest", "v1", "rpc", "cancel_exchange_request"] },
+                "description": "Use a separate exchange in the requested state. Do not run multiple transition requests against one exchange."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('RPC success status', function () { pm.expect([200, 204]).to.include(pm.response.code); });"] } }]
+            },
+            {
+              "name": "List exchanges for current user",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/exchanges?select=id,requester_id,recipient_id,status,request_message,created_at,updated_at,completed_at&or=(requester_id.eq.{{userId}},recipient_id.eq.{{userId}})&order=updated_at.desc",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "exchanges"],
+                  "query": [
+                    { "key": "select", "value": "id,requester_id,recipient_id,status,request_message,created_at,updated_at,completed_at" },
+                    { "key": "or", "value": "(requester_id.eq.{{userId}},recipient_id.eq.{{userId}})" },
+                    { "key": "order", "value": "updated_at.desc" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            }
+          ]
+        },
+        {
+          "name": "Notifications",
+          "item": [
+            {
+              "name": "List current user's notifications",
+              "request": {
+                "method": "GET",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+                ],
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/notifications?select=id,user_id,type,title,body,read_at,created_at&user_id=eq.{{userId}}&order=created_at.desc",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "notifications"],
+                  "query": [
+                    { "key": "select", "value": "id,user_id,type,title,body,read_at,created_at" },
+                    { "key": "user_id", "value": "eq.{{userId}}" },
+                    { "key": "order", "value": "created_at.desc" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 200', function () { pm.response.to.have.status(200); });"] } }]
+            },
+            {
+              "name": "Mark own notification read",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" },
+                  { "key": "Prefer", "value": "return=minimal" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"read_at\": \"{{readAt}}\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/notifications?id=eq.{{notificationId}}&user_id=eq.{{userId}}",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "notifications"],
+                  "query": [
+                    { "key": "id", "value": "eq.{{notificationId}}" },
+                    { "key": "user_id", "value": "eq.{{userId}}" }
+                  ]
+                }
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected HTTP 204', function () { pm.response.to.have.status(204); });"] } }]
+            }
+          ]
+        },
+        {
+          "name": "Authorization",
+          "item": [
+            {
+              "name": "Admin-only catalog write denial (non-admin token)",
+              "request": {
+                "method": "POST",
+                "header": [
+                  { "key": "apikey", "value": "{{anonKey}}" },
+                  { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+                  { "key": "Content-Type", "value": "application/json" }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"{{catalogCategoryName}}\",\n  \"slug\": \"{{catalogCategorySlug}}\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{supabaseUrl}}/rest/v1/skill_categories",
+                  "host": ["{{supabaseUrl}}"],
+                  "path": ["rest", "v1", "skill_categories"]
+                },
+                "description": "Authorization probe only. Use a confirmed non-admin test account and unique placeholder values. The current initial migration grants catalog reads only; later admin-policy migrations may change this expected denial for administrators."
+              },
+              "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Expected authorization denial (HTTP 401 or 403)', function () { pm.expect(pm.response.code).to.be.oneOf([401, 403]); });"] } }]
+            }
+          ]
+        },
+        {
+          "name": "Error example — request without API key",
+          "request": {
+            "method": "GET",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{accessToken}}" }
+            ],
+            "url": {
+              "raw": "{{supabaseUrl}}/rest/v1/profiles?select=id",
+              "host": ["{{supabaseUrl}}"],
+              "path": ["rest", "v1", "profiles"],
+              "query": [{ "key": "select", "value": "id" }]
+            },
+            "description": "Intentional configuration error example. Supabase gateway behavior can vary; inspect the actual response and do not treat it as a valid data request."
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Missing API key did not produce an asserted successful API result', function () {",
+                  "  pm.expect(pm.response.code).to.be.at.least(400);",
+                  "});",
+                  "pm.test('Error response body is inspectable', function () { pm.expect(pm.response.text()).not.to.equal(''); });"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
