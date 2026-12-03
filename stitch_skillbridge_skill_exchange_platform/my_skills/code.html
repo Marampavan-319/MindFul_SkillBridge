@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>SkillBridge</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0" id="sidebar"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span></a><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><nav class="flex-1 overflow-y-auto px-space-md py-space-lg space-y-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Main Menu</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="discover-people" href="#"><span class="material-symbols-outlined text-[20px]">explore</span><span>Discover People</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="my-skills" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>My Skills</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>My Exchanges</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="learning-sessions" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Learning Sessions</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span><span>Messages</span></span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">3</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span>Notifications</span></span><span class="px-space-xs py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">5</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Community</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews-and-reputation" href="#"><span class="material-symbols-outlined text-[20px]">star_outline</span><span>Reviews &amp; Reputation</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Community</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[20px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-support" href="#"><span class="material-symbols-outlined text-[20px]">help_outline</span><span>Help &amp; Support</span></a></div></div></nav></aside><div class="lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1"><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><div class="lg:hidden flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/></div><div class="relative w-full max-w-md hidden sm:block"><span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search skills, peers, or sessions..." type="search"/></div></div><div class="flex items-center gap-space-sm"><a aria-label="Messages" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span></a><a aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></a><a aria-label="Settings" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span></a><div class="relative group"><button class="flex items-center gap-space-sm p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant hidden sm:inline">expand_more</span></button><div class="hidden group-hover:block absolute right-0 mt-1 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_10px_25px_rgba(23,43,42,0.1)] py-space-xs z-50"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[18px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a><div class="my-space-xs border-t border-outline-variant"></div><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-error hover:bg-error-container hover:text-on-error-container" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Logout</span></a></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-lg"><div class="flex flex-col w-full pb-space-xl">
+<div class="max-w-7xl w-full mx-auto py-space-lg space-y-space-xl">
+<section class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="space-y-space-xs">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Skill Portfolio • 01</p>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">My Skills</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Curate the expertise you share with peers and track the capabilities you are actively building.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-md bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center gap-space-sm pr-space-md">
+<svg class="w-11 h-11 text-primary" fill="none" viewbox="0 0 44 44">
+<circle cx="22" cy="22" r="18" stroke="currentColor" stroke-opacity="0.15" stroke-width="4"></circle>
+<circle cx="22" cy="22" r="18" stroke="currentColor" stroke-dasharray="113" stroke-dashoffset="32" stroke-linecap="round" stroke-width="4" transform="rotate(-90 22 22)"></circle>
+<text class="font-label-sm text-label-sm fill-on-surface" font-size="11" font-weight="600" text-anchor="middle" x="22" y="26">72%</text>
+</svg>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Profile Strength</p>
+<p class="font-title-md text-title-md text-on-surface">4 Teaching • 3 Learning</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Peer Endorsements</p>
+<p class="font-label-lg text-label-lg text-on-surface">18 Verified</p>
+</div>
+</div>
+</div>
+</section>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="inline-flex p-1 bg-surface-container-low rounded-xl gap-1 self-start" role="tablist">
+<button class="tab-btn px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all flex items-center gap-space-xs" data-tab="teach" onclick="switchTab('teach')" type="button">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span>Skills I Can Teach</span>
+</button>
+<button class="tab-btn px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-space-xs" data-tab="learn" onclick="switchTab('learn')" type="button">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+<span>Skills I Want to Learn</span>
+</button>
+<button class="tab-btn px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-space-xs" data-tab="categories" onclick="switchTab('categories')" type="button">
+<span class="material-symbols-outlined text-[18px]">category</span>
+<span>Skill Categories</span>
+</button>
+</div>
+<div id="teach-cta-wrap">
+<button class="px-space-lg py-space-sm bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-space-sm" onclick="openSkillDrawer('add', 'teach')" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Add New Teaching Skill</span>
+</button>
+</div>
+<div class="hidden" id="learn-cta-wrap">
+<button class="px-space-lg py-space-sm bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-space-sm" onclick="openSkillDrawer('add', 'learn')" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span>Add Learning Goal</span>
+</button>
+</div>
+</div>
+<section class="tab-panel space-y-space-lg" id="panel-teach">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-lg" id="teach-grid">
+<article class="skill-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                  Web Development
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">React &amp; TypeScript Architecture</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="Web Development" data-desc="Component-driven design systems, state management patterns, and type-safe hooks for production web apps." data-exp="5+ years" data-level="Expert" data-name="React &amp; TypeScript Architecture" onclick="openSkillDrawer('edit', 'teach', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Proficiency</p>
+<p class="font-label-lg text-label-lg text-primary">Expert</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Experience</p>
+<p class="font-label-lg text-label-lg text-on-surface">5+ years</p>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-full"></div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Component-driven design systems, state management patterns, and type-safe hooks for production web apps.
+            </p>
+</div>
+</article>
+<article class="skill-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+                  UI/UX Design
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Design Systems in Figma</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="UI/UX Design" data-desc="Tokenized typography, auto-layout component libraries, and developer handoff workflows." data-exp="3.5 years" data-level="Advanced" data-name="Design Systems in Figma" onclick="openSkillDrawer('edit', 'teach', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Proficiency</p>
+<p class="font-label-lg text-label-lg text-primary">Advanced</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Experience</p>
+<p class="font-label-lg text-label-lg text-on-surface">3.5 years</p>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-3/4"></div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Tokenized typography, auto-layout component libraries, and developer handoff workflows.
+            </p>
+</div>
+</article>
+<article class="skill-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+                  Communication
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Technical Storytelling</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="Communication" data-desc="Structuring product demos, stakeholder pitches, and architecture reviews for clarity and buy-in." data-exp="4 years" data-level="Advanced" data-name="Technical Storytelling" onclick="openSkillDrawer('edit', 'teach', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Proficiency</p>
+<p class="font-label-lg text-label-lg text-primary">Advanced</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Experience</p>
+<p class="font-label-lg text-label-lg text-on-surface">4 years</p>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-3/4"></div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Structuring product demos, stakeholder pitches, and architecture reviews for clarity and buy-in.
+            </p>
+</div>
+</article>
+<article class="skill-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+                  Programming
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Python Automation &amp; CLI Tools</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="Programming" data-desc="Building repeatable data pipelines, file organizers, and lightweight internal CLI utilities." data-exp="2 years" data-level="Intermediate" data-name="Python Automation &amp; CLI Tools" onclick="openSkillDrawer('edit', 'teach', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Delete skill" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg px-space-md py-space-sm">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Proficiency</p>
+<p class="font-label-lg text-label-lg text-secondary">Intermediate</p>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Experience</p>
+<p class="font-label-lg text-label-lg text-on-surface">2 years</p>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full w-1/2"></div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Building repeatable data pipelines, file organizers, and lightweight internal CLI utilities.
+            </p>
+</div>
+</article>
+</div>
+</section>
+<section class="tab-panel hidden space-y-space-lg" id="panel-learn">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-lg" id="learn-grid">
+<article class="learn-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                  AI and Machine Learning
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">LLM Prompt Engineering &amp; RAG</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit goal" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="AI and Machine Learning" data-desc="Build retrieval-augmented generation workflows and evaluate model outputs reliably." data-exp="0.5 years" data-level="Beginner" data-name="LLM Prompt Engineering &amp; RAG" onclick="openSkillDrawer('edit', 'learn', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Remove goal" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Current</p>
+<p class="font-label-lg text-label-lg text-on-surface">Beginner</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">arrow_forward</span>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Desired</p>
+<p class="font-label-lg text-label-lg text-primary">Advanced</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Build retrieval-augmented generation workflows and evaluate model outputs reliably.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-primary">3 matching mentors available</span>
+<button class="font-label-md text-label-md text-primary hover:underline" data-category="AI and Machine Learning" data-desc="Build retrieval-augmented generation workflows and evaluate model outputs reliably." data-exp="0.5 years" data-level="Beginner" data-name="LLM Prompt Engineering &amp; RAG" onclick="openSkillDrawer('edit', 'learn', this)" type="button">Edit</button>
+</div>
+</article>
+<article class="learn-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant font-label-sm text-label-sm">
+                  Data Science
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">SQL Analytics &amp; dbt</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit goal" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="Data Science" data-desc="Write modular SQL models and automate data quality tests for product analytics." data-exp="1 year" data-level="Intermediate" data-name="SQL Analytics &amp; dbt" onclick="openSkillDrawer('edit', 'learn', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Remove goal" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Current</p>
+<p class="font-label-lg text-label-lg text-on-surface">Intermediate</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">arrow_forward</span>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Desired</p>
+<p class="font-label-lg text-label-lg text-primary">Expert</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Write modular SQL models and automate data quality tests for product analytics.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-primary">5 matching mentors available</span>
+<button class="font-label-md text-label-md text-primary hover:underline" data-category="Data Science" data-desc="Write modular SQL models and automate data quality tests for product analytics." data-exp="1 year" data-level="Intermediate" data-name="SQL Analytics &amp; dbt" onclick="openSkillDrawer('edit', 'learn', this)" type="button">Edit</button>
+</div>
+</article>
+<article class="learn-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md">
+<div class="space-y-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-space-xs min-w-0">
+<span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+                  Languages
+                </span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Conversational Spanish</h3>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Edit goal" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-category="Languages" data-desc="Practice everyday workplace conversations and listening comprehension with native speakers." data-exp="3 months" data-level="Beginner" data-name="Conversational Spanish" onclick="openSkillDrawer('edit', 'learn', this)" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button aria-label="Remove goal" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Current</p>
+<p class="font-label-lg text-label-lg text-on-surface">Beginner</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">arrow_forward</span>
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Desired</p>
+<p class="font-label-lg text-label-lg text-primary">Intermediate</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              Practice everyday workplace conversations and listening comprehension with native speakers.
+            </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-sm text-label-sm text-primary">8 matching mentors available</span>
+<button class="font-label-md text-label-md text-primary hover:underline" data-category="Languages" data-desc="Practice everyday workplace conversations and listening comprehension with native speakers." data-exp="3 months" data-level="Beginner" data-name="Conversational Spanish" onclick="openSkillDrawer('edit', 'learn', this)" type="button">Edit</button>
+</div>
+</article>
+</div>
+</section>
+<section class="tab-panel hidden space-y-space-lg" id="panel-categories">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">code</span>
+<p class="font-title-md text-title-md text-on-surface">Programming</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">1 Teaching • 0 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">web</span>
+<p class="font-title-md text-title-md text-on-surface">Web Development</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">1 Teaching • 0 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">smart_toy</span>
+<p class="font-title-md text-title-md text-on-surface">AI &amp; Machine Learning</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">0 Teaching • 1 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">analytics</span>
+<p class="font-title-md text-title-md text-on-surface">Data Science</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">0 Teaching • 1 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">design_services</span>
+<p class="font-title-md text-title-md text-on-surface">UI/UX Design</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">1 Teaching • 0 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">palette</span>
+<p class="font-title-md text-title-md text-on-surface">Graphic Design</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">0 Teaching • 0 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">business_center</span>
+<p class="font-title-md text-title-md text-on-surface">Business</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">0 Teaching • 0 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">forum</span>
+<p class="font-title-md text-title-md text-on-surface">Communication</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">1 Teaching • 0 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">translate</span>
+<p class="font-title-md text-title-md text-on-surface">Languages</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">0 Teaching • 1 Learning</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[24px]">more_horiz</span>
+<p class="font-title-md text-title-md text-on-surface">Other</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">0 Teaching • 0 Learning</p>
+</div>
+</div>
+</section>
+</div>
+<div class="hidden fixed inset-0 bg-on-surface/30 backdrop-blur-sm z-50 flex justify-end" id="skill-drawer-backdrop">
+<div class="w-full max-w-md bg-surface-container-lowest h-full shadow-xl p-space-lg flex flex-col justify-between overflow-y-auto">
+<div class="space-y-space-lg">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-primary" id="drawer-subtitle">Teaching Skill</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface" id="drawer-title">Add New Skill</h2>
+</div>
+<button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="closeSkillDrawer()" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="space-y-space-md" id="skill-form" onsubmit="handleSkillSubmit(event)">
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="field-name">Skill Name</label>
+<input class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container" id="field-name" placeholder="e.g., React &amp; TypeScript Architecture" required="" type="text"/>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="field-category">Category</label>
+<select class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container" id="field-category">
+<option value="Programming">Programming</option>
+<option value="Web Development">Web Development</option>
+<option value="AI and Machine Learning">AI and Machine Learning</option>
+<option value="Data Science">Data Science</option>
+<option value="UI/UX Design">UI/UX Design</option>
+<option value="Graphic Design">Graphic Design</option>
+<option value="Business">Business</option>
+<option value="Communication">Communication</option>
+<option value="Languages">Languages</option>
+<option value="Other">Other</option>
+</select>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="field-level">Proficiency Level</label>
+<select class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container" id="field-level">
+<option value="Beginner">Beginner</option>
+<option value="Intermediate">Intermediate</option>
+<option value="Advanced">Advanced</option>
+<option value="Expert">Expert</option>
+</select>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="field-exp">Experience</label>
+<input class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container" id="field-exp" placeholder="e.g., 3 years" type="text"/>
+</div>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="field-desc">Description</label>
+<textarea class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container resize-none" id="field-desc" placeholder="Describe what you can teach or what you aim to learn..." rows="4"></textarea>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-md">
+<button class="px-space-md py-space-sm bg-surface-container-low hover:bg-surface-container text-on-surface rounded-lg font-label-lg text-label-lg transition-colors" onclick="closeSkillDrawer()" type="button">
+              Cancel
+            </button>
+<button class="px-space-lg py-space-sm bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-lg text-label-lg shadow-sm transition-colors" type="submit">
+              Save Skill
+            </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function switchTab(tab) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+    document.getElementById('panel-' + tab).classList.remove('hidden');
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      const isActive = btn.dataset.tab === tab;
+      btn.className = isActive
+        ? 'tab-btn px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all flex items-center gap-space-xs'
+        : 'tab-btn px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all flex items-center gap-space-xs';
+    });
+
+    const teachCta = document.getElementById('teach-cta-wrap');
+    const learnCta = document.getElementById('learn-cta-wrap');
+    teachCta.classList.toggle('hidden', tab !== 'teach');
+    learnCta.classList.toggle('hidden', tab !== 'learn');
+  }
+
+  function openSkillDrawer(mode, type, btn) {
+    const backdrop = document.getElementById('skill-drawer-backdrop');
+    const title = document.getElementById('drawer-title');
+    const subtitle = document.getElementById('drawer-subtitle');
+    const form = document.getElementById('skill-form');
+
+    subtitle.textContent = type === 'teach' ? 'Teaching Skill' : 'Learning Goal';
+    title.textContent = mode === 'edit' ? 'Edit Skill' : (type === 'teach' ? 'Add New Teaching Skill' : 'Add Learning Goal');
+
+    if (mode === 'edit' && btn) {
+      document.getElementById('field-name').value = btn.dataset.name || '';
+      document.getElementById('field-category').value = btn.dataset.category || 'Programming';
+      document.getElementById('field-level').value = btn.dataset.level || 'Intermediate';
+      document.getElementById('field-exp').value = btn.dataset.exp || '';
+      document.getElementById('field-desc').value = btn.dataset.desc || '';
+    } else {
+      form.reset();
+    }
+
+    backdrop.classList.remove('hidden');
+  }
+
+  function closeSkillDrawer() {
+    document.getElementById('skill-drawer-backdrop').classList.add('hidden');
+  }
+
+  function handleSkillSubmit(e) {
+    e.preventDefault();
+    closeSkillDrawer();
+  }
+
+  function deleteCard(btn) {
+    const card = btn.closest('article');
+    if (card) {
+      card.remove();
+    }
+  }
+</script></main></div></body></html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>SkillBridge</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0" id="sidebar"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span></a><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><nav class="flex-1 overflow-y-auto px-space-md py-space-lg space-y-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Main Menu</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="discover-people" href="#"><span class="material-symbols-outlined text-[20px]">explore</span><span>Discover People</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-skills" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>My Skills</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>My Exchanges</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="learning-sessions" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Learning Sessions</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span><span>Messages</span></span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">3</span></a><a aria-current="page" class="flex items-center justify-between px-space-sm py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="notifications" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span>Notifications</span></span><span class="px-space-xs py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">5</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Community</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews-and-reputation" href="#"><span class="material-symbols-outlined text-[20px]">star_outline</span><span>Reviews &amp; Reputation</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Community</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[20px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-support" href="#"><span class="material-symbols-outlined text-[20px]">help_outline</span><span>Help &amp; Support</span></a></div></div></nav></aside><div class="lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1"><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><div class="lg:hidden flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/></div><div class="relative w-full max-w-md hidden sm:block"><span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search skills, peers, or sessions..." type="search"/></div></div><div class="flex items-center gap-space-sm"><a aria-label="Messages" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span></a><a aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></a><a aria-label="Settings" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span></a><div class="relative group"><button class="flex items-center gap-space-sm p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant hidden sm:inline">expand_more</span></button><div class="hidden group-hover:block absolute right-0 mt-1 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_10px_25px_rgba(23,43,42,0.1)] py-space-xs z-50"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[18px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a><div class="my-space-xs border-t border-outline-variant"></div><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-error hover:bg-error-container hover:text-on-error-container" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Logout</span></a></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-lg"><div class="flex flex-col w-full">
+<div class="max-w-7xl w-full mx-auto py-space-xl space-y-space-xl">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container">Activity Center</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm" id="unread-badge">4 Unread</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Notifications</h1>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface shadow-sm hover:bg-surface-container-low transition-all font-label-lg text-label-lg" id="mark-all-read-btn" onclick="markAllAsRead()" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary-container">done_all</span>
+<span>Mark All as Read</span>
+</button>
+</div>
+</div>
+<div aria-label="Notification filters" class="flex items-center gap-space-sm overflow-x-auto pb-space-xs" role="tablist">
+<button class="tab-btn active-tab px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-sm transition-all whitespace-nowrap" onclick="filterNotifications('all', this)" type="button">
+        All
+      </button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shadow-sm transition-all whitespace-nowrap" onclick="filterNotifications('unread', this)" type="button">
+        Unread
+      </button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shadow-sm transition-all whitespace-nowrap" onclick="filterNotifications('exchange', this)" type="button">
+        Exchange Requests
+      </button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shadow-sm transition-all whitespace-nowrap" onclick="filterNotifications('message', this)" type="button">
+        Messages
+      </button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shadow-sm transition-all whitespace-nowrap" onclick="filterNotifications('session', this)" type="button">
+        Learning Sessions
+      </button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface shadow-sm transition-all whitespace-nowrap" onclick="filterNotifications('review', this)" type="button">
+        Reviews
+      </button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<div class="lg:col-span-8 space-y-space-md" id="notification-list">
+<article class="notification-card group relative bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-space-md items-start" data-category="exchange" data-unread="true">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Warm natural portrait of a smiling East Asian woman in her late twenties wearing a soft sage knit sweater in a sunlit modern studio, shallow depth of field, clean minimalist SaaS aesthetic with subtle teal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj4TxsO6yONqrrKilbconcFgKt3i9_7cDCZRdBYo5C0MznT3822tYgFP4D0EC28o02bjuv806DsW8QxnItnxleTudPV6GX24Lc8swLR4I3sdTCNrFm7qKAQB64-K2yL8mKONS8tCLVeBYaLJkYiYIb3IFkJcn5Fb1P9ucRPGiLRz-BkkMGGp6tJcGWISJ6DEG49ePhydk9thElenIdjk4mKvtgQRuPu7T3aJg2aIw"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]">swap_horiz</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 space-y-space-xs">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="unread-dot w-2.5 h-2.5 rounded-full bg-primary-container shrink-0" title="Unread"></span>
+<h2 class="font-title-md text-title-md text-on-surface truncate">New Exchange Request</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">12m ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span class="font-label-lg text-on-surface">Maya Lin</span> wants to exchange <span class="px-space-sm py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">UI/UX Prototyping</span> for your <span class="px-space-sm py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">Python Data Analysis</span>.
+            </p>
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors" type="button">
+                  Review Request
+                </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="mark-read-btn inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-primary-container hover:bg-primary-fixed/40 font-label-md text-label-md transition-colors" onclick="markCardAsRead(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Mark as Read</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container font-label-md text-label-md transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<article class="notification-card group relative bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-space-md items-start" data-category="exchange" data-unread="true">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Confident portrait of a Black male software architect in his early thirties wearing minimalist tortoiseshell glasses and a crisp navy button-down, soft daylight, clean neutral background, modern professional SaaS look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuEr0b56puRzs7Hv_hTMuawYDKOxro5F-ML-A5eUa-VYL60UgHLCupnG_6E75fyHdSMOqdTjANi3arqqzl3fDynQNp98XaHIJwpGb5kHekPgU7pavIoncd6Zq-mFfCRSVzvfaqk7pLG36gnRNGb79TtEhKFFMo7K1IayV0iqICqQm2WaqMmaJGcYWhxxq4XBsswGf7IiiEf1DyEK3uFmYrz0oq0vWSNhXmDObkjBY"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 space-y-space-xs">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="unread-dot w-2.5 h-2.5 rounded-full bg-primary-container shrink-0" title="Unread"></span>
+<h2 class="font-title-md text-title-md text-on-surface truncate">Exchange Request Accepted</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">1h ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span class="font-label-lg text-on-surface">Marcus Vance</span> accepted your skill exchange proposal for <span class="font-label-lg text-on-surface">System Architecture &amp; Cloud Scaling</span>. You can now schedule your kickoff session.
+            </p>
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md transition-colors" type="button">
+                  Schedule Session
+                </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="mark-read-btn inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-primary-container hover:bg-primary-fixed/40 font-label-md text-label-md transition-colors" onclick="markCardAsRead(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Mark as Read</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container font-label-md text-label-md transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<article class="notification-card group relative bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-space-md items-start" data-category="message" data-unread="true">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Friendly headshot of a Hispanic woman in her twenties with curly dark hair and a warm smile, wearing a cream linen blazer in a bright airy workspace, soft natural lighting, modern editorial portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYqmHo5QEO1zUbO-Ig8rykDEFFLneGSYnx_AtPyAZIMv6q4PvEtqvXR8CTeojxUnmUxUo9N0jtp9a1J3X5i8pEkJWTj-7d2BviXMULUljxxogJCKDISGqB6S-NljTy37K8O9AJv8lR6f282RgaWf7cmICRogvd1QkXjIBi_O_8Mzuwska2FfV6f2OwkS9OE5z8bupif2eaQvgsmpHXFckR8g9tqDMXZxRLa4TENGo"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]">chat_bubble</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 space-y-space-xs">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="unread-dot w-2.5 h-2.5 rounded-full bg-primary-container shrink-0" title="Unread"></span>
+<h2 class="font-title-md text-title-md text-on-surface truncate">New Message from Elena Rostova</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">2h ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+              "Hey! I uploaded the Figma component library we discussed so you can review the token structure before Thursday's walkthrough."
+            </p>
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container font-label-md text-label-md transition-colors" type="button">
+                  Reply in Messages
+                </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="mark-read-btn inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-primary-container hover:bg-primary-fixed/40 font-label-md text-label-md transition-colors" onclick="markCardAsRead(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Mark as Read</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container font-label-md text-label-md transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<article class="notification-card group relative bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-space-md items-start" data-category="session" data-unread="true">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Portrait of a South Asian male product designer in his early thirties with a neat beard, wearing a charcoal crewneck sweater in a minimalist sunlit office, warm inviting expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBigJwIi8UyhLsR82jJO6l1yYMHGEaNHYJsVsJmIbsNhcqayT4meRypMBdt_ZPGV1VKKptqIdEDcpvj3r9PJ9SGOPihe6dth42eQTizO_vVH3j080LvYLmSeV6-LhkMNhOr0KTEPTGf4jZo5yg89Q6ibHWYKoFbrP3xuiz8fnKf7lys1URG74GAcgGGepbvNtCnDGMF5lWF06WIaezqhRgFze2gP6_dcLVvT6cg5sY"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 space-y-space-xs">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="unread-dot w-2.5 h-2.5 rounded-full bg-primary-container shrink-0" title="Unread"></span>
+<h2 class="font-title-md text-title-md text-on-surface truncate">Upcoming Learning Session Reminder</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">3h ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Your 1-on-1 session <span class="font-label-lg text-on-surface">Interactive Data Storytelling</span> with <span class="font-label-lg text-on-surface">Arjun Patel</span> starts today at <span class="font-label-lg text-primary-container">4:00 PM EST</span>.
+            </p>
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors" type="button">
+                  Join Waiting Room
+                </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="mark-read-btn inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-primary-container hover:bg-primary-fixed/40 font-label-md text-label-md transition-colors" onclick="markCardAsRead(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Mark as Read</span>
+</button>
+<button class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container font-label-md text-label-md transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<article class="notification-card group relative bg-surface-container-low rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-space-md items-start" data-category="exchange" data-unread="false">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Natural portrait of a Scandinavian woman in her thirties with blonde hair tied back, wearing a light olive shirt in a bright modern studio, calm and approachable expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRi13nYFR5G9Ntatx2d5NKw_COoJEPanyG7j5sBtBHxtuuD4APpjSvp-kdi1maA510a-8c3QkGIzfccjumkXHJLmqJjbS9OLCsL2hLxgFSEr_QUxL3Ub3B3AkDWIvmfPh5webnmd9StwyT9ihJen8WAZKDTFMvoali9hB20ZhaMHbxAgksBHM1MdqVjZHzH3Bp4L8j7KdvlYa1aUIlR6qxmfBr6xi4MPMvXinWc4A"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]">task_alt</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 space-y-space-xs">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<h2 class="font-title-md text-title-md text-on-surface truncate">Skill Exchange Completed</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              You and <span class="font-label-lg text-on-surface">Freja Lindqvist</span> completed all 4 sessions of <span class="font-label-lg text-on-surface">TypeScript &amp; Accessibility</span>. Share a review to boost both profiles.
+            </p>
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md shadow-sm transition-colors" type="button">
+                  Leave a Review
+                </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container font-label-md text-label-md transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<article class="notification-card group relative bg-surface-container-low rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row gap-space-md items-start" data-category="review" data-unread="false">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Warm portrait of a Middle Eastern man in his late twenties wearing a casual denim overshirt over a white tee, soft natural light, clean modern background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8J1C5RN5tG7rgFDLPk9ZROt-KU3nPH1yMESw7tMFQya8FZ4ojND6uWZQzRMRPQyAuIRfkY2niMceQYcX6FXL4pugnZJ8PfWOxYUvvj44MLyn1CeiXvH-8E1Gsn5xvwn4xf2JxFWY1NJEq_q66zSymU32vwMkpT3RNl5SDu25_sRf9p0TQdZZQiG_A0o5gWy-0hNImnoBd5QAtzZc9rmdVADhPA2KVahNr2x1XOTs"/>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 space-y-space-xs">
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<h2 class="font-title-md text-title-md text-on-surface truncate">New 5-Star Review Received</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">2d ago</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span class="font-label-lg text-on-surface">Tariq Al-Mansoor</span> rated your <span class="font-label-lg text-on-surface">SQL Query Optimization</span> mentorship 5.0 stars: "Clear explanations and practical real-world exercises."
+            </p>
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md shadow-sm transition-colors" type="button">
+                  View Reputation
+                </button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container font-label-md text-label-md transition-colors" onclick="deleteCard(this)" type="button">
+<span class="material-symbols-outlined text-[16px]">delete_outline</span>
+<span>Delete</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<div class="hidden bg-surface-container-lowest rounded-xl p-space-xl text-center shadow-sm space-y-space-sm" id="empty-state">
+<div class="w-12 h-12 rounded-full bg-surface-container text-primary-container mx-auto flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">notifications_off</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">All caught up!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">No notifications match this filter right now.</p>
+</div>
+</div>
+<aside class="lg:col-span-4 space-y-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Weekly Pulse</h3>
+<span class="font-label-sm text-label-sm text-primary-container bg-primary-fixed/50 px-space-sm py-0.5 rounded-full">Last 7 Days</span>
+</div>
+<div class="flex items-center gap-space-lg">
+<div class="relative w-20 h-20 shrink-0 text-primary-container">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15.5" stroke="currentColor" stroke-opacity="0.15" stroke-width="3.5"></circle>
+<circle cx="18" cy="18" fill="none" r="15.5" stroke="currentColor" stroke-dasharray="97.4" stroke-dashoffset="14.6" stroke-linecap="round" stroke-width="3.5"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="font-title-md text-title-md text-on-surface">85%</span>
+</div>
+</div>
+<div class="space-y-space-xs">
+<p class="font-label-lg text-label-lg text-on-surface">Response Rate</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">You respond to exchange requests within 2 hours on average.</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Alert Preferences</h3>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">tune</span>
+</div>
+<div class="space-y-space-sm">
+<label class="flex items-center justify-between gap-space-md p-space-sm rounded-lg bg-surface-container-lowest cursor-pointer">
+<span class="font-body-md text-body-md text-on-surface">Exchange Requests</span>
+<input checked="" class="w-4 h-4 accent-primary-container rounded cursor-pointer" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between gap-space-md p-space-sm rounded-lg bg-surface-container-lowest cursor-pointer">
+<span class="font-body-md text-body-md text-on-surface">Session Reminders</span>
+<input checked="" class="w-4 h-4 accent-primary-container rounded cursor-pointer" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between gap-space-md p-space-sm rounded-lg bg-surface-container-lowest cursor-pointer">
+<span class="font-body-md text-body-md text-on-surface">Direct Messages</span>
+<input checked="" class="w-4 h-4 accent-primary-container rounded cursor-pointer" type="checkbox"/>
+</label>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+<script>
+  let currentFilter = 'all';
+
+  function updateUnreadCount() {
+    const unreadCards = document.querySelectorAll('.notification-card[data-unread="true"]');
+    const badge = document.getElementById('unread-badge');
+    if (badge) {
+      badge.textContent = unreadCards.length + ' Unread';
+      if (unreadCards.length === 0) {
+        badge.classList.remove('bg-primary-fixed', 'text-on-primary-fixed');
+        badge.classList.add('bg-surface-container', 'text-on-surface-variant');
+      }
+    }
+  }
+
+  function checkEmptyState() {
+    const visibleCards = Array.from(document.querySelectorAll('.notification-card')).filter(
+      card => !card.classList.contains('hidden')
+    );
+    const emptyState = document.getElementById('empty-state');
+    if (emptyState) {
+      emptyState.classList.toggle('hidden', visibleCards.length > 0);
+    }
+  }
+
+  function filterNotifications(category, btn) {
+    currentFilter = category;
+    document.querySelectorAll('.tab-btn').forEach(tab => {
+      tab.classList.remove('bg-primary-container', 'text-on-primary-container', 'active-tab');
+      tab.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+    });
+    if (btn) {
+      btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+      btn.classList.add('bg-primary-container', 'text-on-primary-container', 'active-tab');
+    }
+
+    document.querySelectorAll('.notification-card').forEach(card => {
+      const cardCat = card.getAttribute('data-category');
+      const isUnread = card.getAttribute('data-unread') === 'true';
+      let show = false;
+      if (category === 'all') show = true;
+      else if (category === 'unread') show = isUnread;
+      else show = cardCat === category;
+
+      card.classList.toggle('hidden', !show);
+    });
+    checkEmptyState();
+  }
+
+  function markCardAsRead(btn) {
+    const card = btn.closest('.notification-card');
+    if (!card) return;
+    card.setAttribute('data-unread', 'false');
+    card.classList.remove('bg-surface-container-lowest');
+    card.classList.add('bg-surface-container-low');
+    const dot = card.querySelector('.unread-dot');
+    if (dot) dot.remove();
+    btn.remove();
+    updateUnreadCount();
+    if (currentFilter === 'unread') {
+      card.classList.add('hidden');
+      checkEmptyState();
+    }
+  }
+
+  function markAllAsRead() {
+    document.querySelectorAll('.notification-card[data-unread="true"]').forEach(card => {
+      card.setAttribute('data-unread', 'false');
+      card.classList.remove('bg-surface-container-lowest');
+      card.classList.add('bg-surface-container-low');
+      const dot = card.querySelector('.unread-dot');
+      if (dot) dot.remove();
+      const markBtn = card.querySelector('.mark-read-btn');
+      if (markBtn) markBtn.remove();
+      if (currentFilter === 'unread') {
+        card.classList.add('hidden');
+      }
+    });
+    updateUnreadCount();
+    checkEmptyState();
+  }
+
+  function deleteCard(btn) {
+    const card = btn.closest('.notification-card');
+    if (!card) return;
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(-4px)';
+    setTimeout(() => {
+      card.remove();
+      updateUnreadCount();
+      checkEmptyState();
+    }, 180);
+  }
+</script></main></div></body></html>

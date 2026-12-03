@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-space-md"><a class="flex items-center gap-space-sm shrink-0" data-path="home" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface tracking-tight">SkillBridge</span></a><nav class="hidden md:flex items-center gap-space-sm" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a aria-current="page" class="px-3 py-1.5 transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg" data-path="home" href="#">Home</a><a class="px-3 py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="px-3 py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="explore-skills" href="#">Explore Skills</a><a class="px-3 py-1.5 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a></nav><div class="flex items-center gap-space-sm shrink-0"><a class="px-4 py-2 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low hover:text-on-surface font-label-lg text-label-lg transition-colors" data-path="login" href="#">Login</a><a class="px-4 py-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg transition-colors" data-path="get-started" href="#">Get Started</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="max-w-7xl mx-auto px-6 lg:px-12"><div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative py-12 lg:py-20 overflow-hidden">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-secondary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="relative grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<div class="lg:col-span-6 flex flex-col items-start gap-6">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary-container/60 text-on-secondary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">swap_horiz</span>
+<span class="font-label-md text-label-md">Peer-to-Peer Skill Exchange</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+          Your Skills Have Value. Share Them. Grow Together.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Trade what you know for what you want to learn. SkillBridge connects curious professionals, creators, and lifelong learners for direct 1-on-1 knowledge exchange—no tuition, no subscriptions, no money required.
+        </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg shadow-sm transition-all" href="#featured-partners">
+<span>Find Your Learning Partner</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low font-label-lg text-label-lg shadow-sm transition-all" href="#how-it-works">
+<span class="material-symbols-outlined text-[18px] text-primary">play_circle</span>
+<span>Explore How It Works</span>
+</a>
+</div>
+<div class="flex items-center gap-6 pt-4">
+<div class="flex -space-x-2.5">
+<img alt="Community member" class="w-9 h-9 rounded-full object-cover shadow-sm" data-alt="Friendly young woman software developer smiling, warm studio portrait, soft teal and off-white background, clean modern SaaS aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv3AQAktDrx1ZtjwBddu4WscCqLbwgaorJ7C2NFNe-XWA41CiHNFvRze9Pe8Qh5xmC7b9e5j9bNI5pT9CdvZW7cLmiIxBcPHKhTOpaLP5-9-ftCE9BVq9P4ZoYeUvslACieL5mIYyz1asj5JMn0s9hnqKCiP_4TEY5dlCxDcPfEqkUhwZ2mftpIiBlIqQDIdhy8778UP5CUAEMSNpDjWTYwa5aX2NS6FUx63hKgRs"/>
+<img alt="Community member" class="w-9 h-9 rounded-full object-cover shadow-sm" data-alt="Confident male UX designer with glasses, warm natural lighting, soft slate blue and white background, modern editorial portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk71k5ajWxYAaHjOUo8EApWYV2H8VXDTEsBBqnyGWVoCUVRwqTyEs3U9NMBnM2IT9HSlwBFYOvkJjyEdc-lp8el4BsnqcLNcBBWxv_iobKWY-8Kel7DDEFgEYVktUPGsvHrsUnhqQZaRUUDksw3UUcs6o-4NdJhr8z6NcoC6GE4RiRPntE66k33TW-4-Iye6VYZDa_FESSW4qgoLgkbMvMG5FYgJHXdxeO6dJ6onc"/>
+<img alt="Community member" class="w-9 h-9 rounded-full object-cover shadow-sm" data-alt="Creative woman illustrator smiling, soft daylight portrait, mint green and off-white backdrop, minimalist professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvtOrfSdfxTNilLFT0SU954OFVDMXh61KdNRAtZDza0yEmmFtB5_QkzQlBFn8J8scqWzA3h6LwdBMvqU7cYylymTvjS6XmZcssqOsObVqGAV_aqQRPl6HFL1bgJiLBr-VtF2uFPT20HQkn-NGfx4LVXwtJfLwSmLXw969LkGU0HunYiHdlGOlk4q1sqrJsupETzrFHNjDSKlZ6KQE2lPkUTfX-Grfsg5MdLklK-L4"/>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">12,400+ Active Learners</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Exchanging 180+ skills worldwide</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-xl bg-surface-container-lowest p-4 shadow-md">
+<img alt="Two people exchanging knowledge" class="w-full h-80 lg:h-96 object-cover rounded-lg" data-alt="Clean modern flat vector-style illustration of two diverse professionals sitting across from each other at a minimalist desk, exchanging glowing geometric skill icons representing code, design, and language. Crisp emerald green #087F65, soft mint, and deep slate blue #0B1C30 palette on a pure white background, airy SaaS editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCizNo5aS-_VBobFpCApNpY5rxloWZMdS7XFsF7a-VZjJB2g-5A0JPpMXqEeyphncXNMNe1SC14T0n7yJsMYrMTTWI1J_Yd9S0Nvx_1EYiDW3FzOfhOEGGGpnJtMpb2c4qY0ScyUcYYDkIN271DaRnYWylT551NLG9WeFsX0Y54QbfAuYBF-jJxpSw6Dq3lVCdjr0dsHAM1KV7oJwpbXz7Pjy1EPDuMkbagdHUGNoY"/>
+<div class="hidden sm:flex items-center gap-3 absolute -bottom-5 -left-5 bg-surface-container-lowest px-4 py-3 rounded-xl shadow-lg">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">98% Match Satisfaction</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Verified peer sessions</span>
+</div>
+</div>
+<div class="hidden sm:flex items-center gap-3 absolute -top-4 -right-4 bg-primary-container text-on-primary-container px-4 py-2.5 rounded-xl shadow-lg">
+<span class="material-symbols-outlined text-[20px]">handshake</span>
+<span class="font-label-lg text-label-lg">$0 Exchange Fee</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 1: How It Works -->
+<section class="py-16 lg:py-24" id="how-it-works">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">01 / Simple Process</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">How SkillBridge Works</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Go from signing up to your first live knowledge exchange in five straightforward steps.</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container-low px-4 py-2 rounded-full self-start md:self-auto">Average match time: 24 hours</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-center justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">person_add</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-outline-variant">01</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-title-md text-title-md text-on-surface">Create your profile</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Set up your bio, timezone, and preferred learning style in under two minutes.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-center justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">school</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-outline-variant">02</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-title-md text-title-md text-on-surface">Add skills you can teach</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">List the tools, languages, or crafts you're confident mentoring others in.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-center justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">auto_awesome</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-outline-variant">03</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-title-md text-title-md text-on-surface">Add skills you want to learn</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pick your next growth goals so our matching engine knows what you seek.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-center justify-between">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">travel_explore</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-outline-variant">04</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-title-md text-title-md text-on-surface">Discover compatible people</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Browse curated peers whose teaching strengths align with your learning wishlist.</p>
+</div>
+</div>
+<div class="bg-primary-container text-on-primary-container rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-center justify-between">
+<div class="w-11 h-11 rounded-lg bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">forum</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary-fixed">05</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-title-md text-title-md text-on-primary">Connect &amp; exchange</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container">Schedule 1-on-1 video sessions, share resources, and grow together.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Popular Skill Categories -->
+<section class="py-12 lg:py-16 bg-surface-container-low rounded-xl px-6 lg:px-10">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">02 / Explore Topics</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Popular Skill Categories</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+        From technical engineering to creative direction and spoken languages, find peers ready to swap expertise.
+      </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">code</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Programming</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Python, Rust, Go, Algorithms</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">language</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Web Development</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">React, TypeScript, Next.js</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Artificial Intelligence</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">LLMs, Prompting, Fine-tuning</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">monitoring</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Data Science</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">SQL, Pandas, Visualization</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">design_services</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">UI/UX Design</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Figma, Prototyping, Research</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">palette</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Graphic Design</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Branding, Typography, Illustration</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">business_center</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Business</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Product Strategy, Growth, Finance</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">record_voice_over</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Communication</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Public Speaking, Storytelling</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm hover:shadow-md transition-all flex items-center justify-between gap-4" href="#featured-partners">
+<div class="flex items-center gap-4 min-w-0">
+<div class="w-12 h-12 rounded-lg bg-secondary-container/50 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">translate</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Languages</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Spanish, Japanese, French, German</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Section 3: Featured Learning Partners -->
+<section class="py-16 lg:py-24" id="featured-partners">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">03 / Community</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Learning Partners</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Real people ready to trade expertise this week. Check compatibility and propose a session.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors" data-path="explore-skills" href="#">
+<span>Browse all partners</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Partner Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-3.5 min-w-0">
+<img alt="Maya Lin" class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Portrait of Maya Lin, a friendly Asian woman product designer in her late 20s wearing a sage green sweater, warm natural lighting, clean minimal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkvmTG7yKxRF-HgDRDggbKb1YyNTca3rc-p06Z-koIUP1FMbrDMauiK88WzBPTPMkgfiJnvB1z3FgATxTdcDVTFf-eDXI79ELkMlSKcxRuHi6FUzZPoqJJcQf6jtb4mOsOgju0t6Lv8C1nIJN4QIY3-Db0jhwgmYGTFObAtGWHJa5bed1Va4A9_ER7n34-n-0ALnhgLLKmQkxGOClEoeUZpnK2gquiAq0hw8HrJpo"/>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Maya Lin</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Senior Product Designer • Seattle</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed shrink-0">
+<svg class="w-4 h-4 text-primary" fill="none" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity="0.25" stroke-width="3"></circle>
+<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-dasharray="56.5" stroke-dashoffset="4" stroke-linecap="round" stroke-width="3" transform="rotate(-90 12 12)"></circle>
+</svg>
+<span class="font-label-sm text-label-sm">96% Match</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Skills Offered</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-md text-label-md">UI/UX Design</span>
+<span class="px-3 py-1 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-md text-label-md">Figma Systems</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Skills Wanted</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">React &amp; TypeScript</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">Spanish</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg transition-colors" onclick="openConnectToast('Maya Lin')" type="button">
+          Request Skill Swap
+        </button>
+</div>
+<!-- Partner Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-3.5 min-w-0">
+<img alt="David Okafor" class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Portrait of David Okafor, a smiling Black male software engineer in his early 30s wearing a crisp white shirt, soft studio lighting, clean off-white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVQRoRMFQVZwLtcLu_nvy1rHxej0BJ7lq9GnDVM0JekYccTuQks5YRxNWpTMQ-D1ZDvURKJ9LjD6JsQwSF2YIHHl-dfJHQjn-imHJQD821EIP0SL0gjhQN7hloAr7MpdoOShjiIPVSQuYHFut-NZ370770CuNsLINfJ61FjdTX9aXnam2H-orRizlpWP1wb3vBEFDDd-bX5IjeWGCIDILtuYlKaX1O9Nsy-q9qs74"/>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">David Okafor</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">ML Engineer • Toronto</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed shrink-0">
+<svg class="w-4 h-4 text-primary" fill="none" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity="0.25" stroke-width="3"></circle>
+<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-dasharray="56.5" stroke-dashoffset="6" stroke-linecap="round" stroke-width="3" transform="rotate(-90 12 12)"></circle>
+</svg>
+<span class="font-label-sm text-label-sm">92% Match</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Skills Offered</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-md text-label-md">Python &amp; AI</span>
+<span class="px-3 py-1 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-md text-label-md">Data Science</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Skills Wanted</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">Public Speaking</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">Graphic Design</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg transition-colors" onclick="openConnectToast('David Okafor')" type="button">
+          Request Skill Swap
+        </button>
+</div>
+<!-- Partner Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-6">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-3.5 min-w-0">
+<img alt="Sofia Rossi" class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Portrait of Sofia Rossi, a warm Italian woman business strategist in her 30s with curly dark hair, soft daylight, modern minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgJMn4holxAvUOKH9pSS1Chbl7RPLBIEPaREUueoi7lCpHcC2CFHtYnfmb_yzV4L6wwheFo9kX655egcM-jJiAnHATZWA-D0K4WMfJGXGaA3RWshHq-1JrV7ve3nb6LwlLMnfrGJQhM7BM4s-Nsnf3JSQIEDWyu6Dd1wL_Lw_RKdoObxvfcEfVOrDPm_xCa1FS0lz7ixBShRGi5DjupeTf95O3v-gsWz1nZI5rTi8"/>
+<div class="flex flex-col min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Sofia Rossi</h3>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Growth Lead • Milan</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed shrink-0">
+<svg class="w-4 h-4 text-primary" fill="none" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity="0.25" stroke-width="3"></circle>
+<circle cx="12" cy="12" r="9" stroke="currentColor" stroke-dasharray="56.5" stroke-dashoffset="8" stroke-linecap="round" stroke-width="3" transform="rotate(-90 12 12)"></circle>
+</svg>
+<span class="font-label-sm text-label-sm">89% Match</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Skills Offered</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-md text-label-md">Business Strategy</span>
+<span class="px-3 py-1 rounded-full bg-secondary-container/60 text-on-secondary-container font-label-md text-label-md">Italian</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Skills Wanted</span>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">Web Development</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">SQL</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg transition-colors" onclick="openConnectToast('Sofia Rossi')" type="button">
+          Request Skill Swap
+        </button>
+</div>
+</div>
+</section>
+<!-- Section 4: Why SkillBridge -->
+<section class="py-12 lg:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<div class="lg:col-span-5 bg-primary text-on-primary rounded-xl p-8 lg:p-10 flex flex-col justify-between gap-8 shadow-md">
+<div class="flex flex-col gap-4">
+<span class="font-label-md text-label-md text-primary-fixed uppercase tracking-wider">04 / Why SkillBridge</span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary">A Human-First Way to Learn &amp; Teach</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container">
+            Traditional courses are expensive and passive. SkillBridge turns learning into an active, reciprocal conversation.
+          </p>
+</div>
+<div class="bg-primary-container rounded-xl p-5 flex items-center justify-between gap-4">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-primary">4.9 / 5.0</span>
+<span class="font-body-sm text-body-sm text-on-primary-container">Average peer session rating</span>
+</div>
+<svg class="w-24 h-12 text-primary-fixed" fill="none" viewbox="0 0 100 40">
+<path d="M4 34 Q 22 28, 36 20 T 68 12 T 96 4" stroke="currentColor" stroke-linecap="round" stroke-width="3"></path>
+<circle cx="96" cy="4" fill="currentColor" r="3.5"></circle>
+</svg>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/60 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">savings</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Learn without expensive courses</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Save thousands on bootcamps by trading your existing expertise directly with peers.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/60 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">volunteer_activism</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Share knowledge</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Teaching reinforces your own mastery while helping someone else unlock a new career skill.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/60 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Meet new people</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Connect with ambitious builders, designers, and mentors across 60+ countries.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/60 text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">trending_up</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Grow your skills</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Get personalized, real-time feedback tailored to your exact projects and questions.</p>
+</div>
+<div class="sm:col-span-2 bg-surface-container-low rounded-xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">diversity_3</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md text-on-surface">Build meaningful connections</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Many SkillBridge pairs turn into long-term collaborators, co-founders, and friends.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Testimonials -->
+<section class="py-12 lg:py-20">
+<div class="flex flex-col gap-2 mb-10">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">05 / Stories</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Loved by Lifelong Learners</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "I traded four weeks of Figma coaching for hands-on Python &amp; Pandas tutoring. I landed my first product analytics role two months later."
+          </p>
+</div>
+<div class="flex items-center gap-3">
+<img alt="Elena Rostova" class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of Elena Rostova, young woman data analyst smiling, warm natural light, clean minimal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYfrLK1a3UoTiho5cZgyEdlUvpH_gqcCSpsbjkV9-I3GmNPjo75PrzQCHwtRTwDb9CFpXtbgdOIr8wzsbO3bLs0IGd9u1kH7xtbKs9P7xa8YF4HrfkC-ExN8WK94seIXjfqCXrAuUp_7i2ZqAgKvTobOCGR7BCzWVnleD7seoRoFL1BXNzAGgkVqwhF3kC9WXFjX72-ngwYvhYvtLwQHUjEvWFc7s1rSKk3y2AFoM"/>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Elena Rostova</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Product Analyst • Berlin</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "Practicing conversational Japanese with a Tokyo-based developer while helping him prepare for system design interviews was effortless and fun."
+          </p>
+</div>
+<div class="flex items-center gap-3">
+<img alt="Marcus Vance" class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of Marcus Vance, friendly male backend engineer with short beard, soft studio lighting, clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXmT8-FervC1DXhwRBtR2-XnZFWnFYG-wwg14CFmb0d2Q6fK1_LPWgvBKmaQZjPC1P-ZBduz7TcQlzBgqQadInI8fXXyTQQM2fmxm07t2aumEJuoSSjRix-ZGljUEPLktS80yK_f_iZ0Q_bn9XFMYSGZIduXwRNbxDQFg5GIWHMf4mo04CQIhcwiborNkQllq7q6imdcubYAnIBwr2yLhibKuXap59lR9QlNOc4Ak"/>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Marcus Vance</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Backend Engineer • Austin</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-sm flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+            "No awkward cold DMs. Everyone on SkillBridge is genuinely excited to teach and learn. It feels like the best parts of a university campus online."
+          </p>
+</div>
+<div class="flex items-center gap-3">
+<img alt="Priya Nair" class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of Priya Nair, smiling South Asian woman marketing director, warm daylight, soft slate background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaA1d32vVJnuiy0cwvfBvI1pCwBR12CEHSXGp0I84ITh8heMzyh72AWhkeWJBFy-lxSmuObz81bFillH1qgQ1dNblfm_TsrfN9TCsN1udNIXR8vIK89ty0tipK6N9LC9WaWMUn01ecXvXaXrER2yNoYnGj-R9o3hfEY7mi326sBmxYEX4-dATJrXckLZqA9GaSKG6oCrI5niBPm9I6dJgJ8bkZ9sVbE9vGxSh0hLQ"/>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Priya Nair</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Marketing Lead • London</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Final CTA -->
+<section class="py-12 lg:py-16 mb-8">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-10 lg:p-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 shadow-sm">
+<div class="flex flex-col gap-3 max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Start Sharing Your Skills Today.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Join thousands of peers trading knowledge every day. Create your free profile and find your first learning partner in minutes.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-4 shrink-0">
+<a class="inline-flex items-center gap-2 px-7 py-3.5 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary font-label-lg text-label-lg shadow-md transition-all" data-path="get-started" href="#">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Interactive Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 bg-inverse-surface text-inverse-on-surface px-5 py-3.5 rounded-xl shadow-xl" id="swap-toast">
+<span class="material-symbols-outlined text-inverse-primary text-[20px]">check_circle</span>
+<span class="font-label-lg text-label-lg" id="swap-toast-text">Skill swap request sent!</span>
+</div>
+</div>
+<script>
+  function openConnectToast(partnerName) {
+    const toast = document.getElementById('swap-toast');
+    const text = document.getElementById('swap-toast-text');
+    text.textContent = 'Skill swap request sent to ' + partnerName + '!';
+    toast.classList.remove('hidden');
+    toast.classList.add('flex');
+    clearTimeout(window.__swapToastTimer);
+    window.__swapToastTimer = setTimeout(function () {
+      toast.classList.add('hidden');
+      toast.classList.remove('flex');
+    }, 3200);
+  }
+</script></div></main><footer class="w-full bg-surface-container-low py-space-xl"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><span class="font-title-md text-title-md text-on-surface">SkillBridge</span><span class="font-body-sm text-body-sm text-on-surface-variant">© 2025 SkillBridge. All rights reserved.</span></div><div class="flex flex-wrap items-center justify-center gap-space-lg"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="faqs" href="#">FAQs</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="terms-and-conditions" href="#">Terms and Conditions</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></div><div class="flex items-center gap-space-md"><a aria-label="Community" class="text-on-surface-variant hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a><a aria-label="Share" class="text-on-surface-variant hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">share</span></a><a aria-label="Email" class="text-on-surface-variant hover:text-on-surface transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">mail</span></a></div></div></footer></body></html>

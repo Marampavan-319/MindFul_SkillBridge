@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm border-b border-outline-variant"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Navigation</span></div><nav class="flex-1 overflow-y-auto px-space-md py-space-md space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="user-management" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span>User Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="skill-management" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Skill Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="exchange-management" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>Exchange Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="session-management" href="#"><span class="material-symbols-outlined text-[20px]">event</span><span>Session Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reviews-management" href="#"><span class="material-symbols-outlined text-[20px]">reviews</span><span>Reviews Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reports-and-moderation" href="#"><span class="material-symbols-outlined text-[20px]">gavel</span><span>Reports and Moderation</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="announcements" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span>Announcements</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Admin Settings</span></a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-outline-variant z-40 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span><span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Admin</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm bg-surface-container-low border border-outline-variant rounded-lg px-space-md py-space-xs w-64"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span><input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant focus:outline-none w-full" placeholder="Global search..." type="text"/></div><button aria-label="Notifications" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button aria-label="Admin profile" class="flex items-center gap-space-sm p-space-xs rounded-lg hover:bg-surface-container-low transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span></button></div></header><main class="relative pt-16 bg-surface w-full px-8"><div class="flex flex-col w-full">
+<!-- Header Section -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pb-space-lg">
+<div>
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary bg-primary/10 px-space-sm py-space-xs rounded-full">Communications</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• Platform Broadcasts</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Announcements</h1>
+</div>
+<button class="inline-flex items-center justify-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-sm" id="scroll-to-form-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Create Announcement</span>
+</button>
+</div>
+<!-- Top Section: Create/Edit Announcement Form Card & Live Preview / Stats -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg mb-space-xl">
+<!-- Form Card (8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm" id="announcement-form-card">
+<div class="flex items-center justify-between mb-space-lg">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface" id="form-heading">Create New Announcement</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Broadcast updates, maintenance alerts, or community highlights to SkillBridge users.</p>
+</div>
+<button class="hidden font-label-md text-label-md text-primary hover:underline" id="reset-form-btn" type="button">Cancel Edit</button>
+</div>
+<form class="space-y-space-md" id="announcement-form">
+<input id="edit-id" type="hidden" value=""/>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="announcement-title">Announcement Title</label>
+<input class="w-full bg-surface-container-low rounded-lg px-space-md py-space-sm font-body-md text-body-md text-on-surface placeholder-on-surface-variant focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm transition-all" id="announcement-title" placeholder="e.g., Spring Mentorship Matching Open" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="target-audience">Target Audience</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low rounded-lg px-space-md py-space-sm pr-space-xl font-body-md text-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm transition-all cursor-pointer" id="target-audience">
+<option value="All Users">All Users</option>
+<option value="Mentors Only">Mentors Only</option>
+<option value="Learners Only">Learners Only</option>
+<option value="New Members (Last 30d)">New Members (Last 30d)</option>
+</select>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-space-xs" for="announcement-message">Message</label>
+<textarea class="w-full bg-surface-container-low rounded-lg px-space-md py-space-sm font-body-md text-body-md text-on-surface placeholder-on-surface-variant focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm transition-all resize-y" id="announcement-message" placeholder="Write your announcement message clearly..." required="" rows="4"></textarea>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pt-space-sm">
+<!-- Schedule / Publish Toggle -->
+<div class="flex items-center gap-space-md">
+<button aria-checked="true" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-primary-container transition-colors duration-200 ease-in-out focus:outline-none" id="publish-toggle" role="switch" type="button">
+<span class="pointer-events-none inline-block h-5 w-5 translate-x-5 transform rounded-full bg-on-primary shadow-sm transition duration-200 ease-in-out mt-0.5 ml-0.5" id="publish-toggle-knob"></span>
+</button>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block" id="toggle-label">Publish Immediately</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="toggle-sublabel">Toggle off to save as a Draft</span>
+</div>
+</div>
+<button class="inline-flex items-center justify-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-sm" id="submit-btn" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span id="submit-btn-text">Publish Announcement</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Right Column: Broadcast Reach & Visual Summary (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<div class="bg-primary text-on-primary rounded-xl p-space-lg shadow-sm relative overflow-hidden">
+<div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-on-primary/10 pointer-events-none"></div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary/80">Estimated Reach</span>
+<span class="material-symbols-outlined text-[20px] text-inverse-primary">campaign</span>
+</div>
+<div class="font-display-lg text-display-lg mb-space-xs" id="reach-count">14,820</div>
+<p class="font-body-sm text-body-sm text-on-primary/80" id="reach-desc">Active verified members across All Users</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex-1 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-title-md text-title-md text-on-surface">Engagement Pulse</span>
+<span class="font-label-sm text-label-sm text-primary bg-primary/10 px-space-sm py-space-xs rounded-full">+18.4%</span>
+</div>
+<div class="w-full h-24 flex items-end gap-space-sm pt-space-sm">
+<div class="flex-1 bg-surface-container rounded-t-lg h-1/2"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg h-2/3"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg h-3/5"></div>
+<div class="flex-1 bg-primary/40 rounded-t-lg h-4/5"></div>
+<div class="flex-1 bg-primary-container rounded-t-lg h-full"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg h-3/4"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-md">Average announcement open rate over the last 6 broadcasts is <strong class="text-on-surface font-semibold">74.2%</strong>.</p>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Announcement History Table -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md mb-space-lg">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Announcement History</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Manage past broadcasts, edit drafts, or remove outdated notices.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-space-sm bg-surface-container-low rounded-lg px-space-md py-space-xs">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span>
+<input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant focus:outline-none w-44" id="history-search" placeholder="Filter announcements..." type="text"/>
+</div>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low rounded-lg">
+<th class="py-space-sm px-space-md font-label-md text-label-md text-on-surface-variant rounded-l-lg">Title</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md text-on-surface-variant">Audience</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md text-on-surface-variant">Published Date</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md text-on-surface-variant">Status</th>
+<th class="py-space-sm px-space-md font-label-md text-label-md text-on-surface-variant text-right rounded-r-lg">Actions</th>
+</tr>
+</thead>
+<tbody class="text-body-md" id="announcement-table-body">
+<!-- Rows populated by JS -->
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    let announcements = [
+      {
+        id: 1,
+        title: "Spring Mentorship Cohort Matching Open",
+        audience: "All Users",
+        message: "Applications for the Spring Mentorship Cohort are now open! Update your skill tags to get matched.",
+        date: "Mar 24, 2025",
+        status: "Published"
+      },
+      {
+        id: 2,
+        title: "Scheduled Platform Maintenance — April 2",
+        audience: "All Users",
+        message: "SkillBridge will undergo brief maintenance from 02:00 to 03:30 UTC.",
+        date: "Mar 20, 2025",
+        status: "Published"
+      },
+      {
+        id: 3,
+        title: "New Mentor Verification Badges",
+        audience: "Mentors Only",
+        message: "Verified mentors with 10+ completed sessions now receive a specialized profile badge.",
+        date: "Mar 15, 2025",
+        status: "Published"
+      },
+      {
+        id: 4,
+        title: "Q2 Community Townhall & Feedback Session",
+        audience: "Learners Only",
+        message: "Join our product team to share what skills and features you want to see next.",
+        date: "—",
+        status: "Draft"
+      }
+    ];
+
+    let isPublishImmediate = true;
+    const audienceReach = {
+      "All Users": { count: "14,820", desc: "Active verified members across All Users" },
+      "Mentors Only": { count: "3,410", desc: "Active verified mentors on SkillBridge" },
+      "Learners Only": { count: "11,410", desc: "Active learners seeking skill exchanges" },
+      "New Members (Last 30d)": { count: "1,290", desc: "Members who joined in the last 30 days" }
+    };
+
+    const form = document.getElementById("announcement-form");
+    const editIdInput = document.getElementById("edit-id");
+    const titleInput = document.getElementById("announcement-title");
+    const audienceSelect = document.getElementById("target-audience");
+    const messageInput = document.getElementById("announcement-message");
+    const publishToggle = document.getElementById("publish-toggle");
+    const publishToggleKnob = document.getElementById("publish-toggle-knob");
+    const toggleLabel = document.getElementById("toggle-label");
+    const toggleSublabel = document.getElementById("toggle-sublabel");
+    const submitBtnText = document.getElementById("submit-btn-text");
+    const formHeading = document.getElementById("form-heading");
+    const resetFormBtn = document.getElementById("reset-form-btn");
+    const tableBody = document.getElementById("announcement-table-body");
+    const searchInput = document.getElementById("history-search");
+    const reachCount = document.getElementById("reach-count");
+    const reachDesc = document.getElementById("reach-desc");
+    const scrollToFormBtn = document.getElementById("scroll-to-form-btn");
+
+    function updateToggleUI() {
+      publishToggle.setAttribute("aria-checked", isPublishImmediate ? "true" : "false");
+      if (isPublishImmediate) {
+        publishToggle.classList.remove("bg-surface-container-highest");
+        publishToggle.classList.add("bg-primary-container");
+        publishToggleKnob.classList.add("translate-x-5");
+        publishToggleKnob.classList.remove("translate-x-0");
+        toggleLabel.textContent = "Publish Immediately";
+        toggleSublabel.textContent = "Toggle off to save as a Draft";
+        submitBtnText.textContent = editIdInput.value ? "Update & Publish" : "Publish Announcement";
+      } else {
+        publishToggle.classList.remove("bg-primary-container");
+        publishToggle.classList.add("bg-surface-container-highest");
+        publishToggleKnob.classList.remove("translate-x-5");
+        publishToggleKnob.classList.add("translate-x-0");
+        toggleLabel.textContent = "Save as Draft";
+        toggleSublabel.textContent = "Toggle on to publish immediately";
+        submitBtnText.textContent = editIdInput.value ? "Update Draft" : "Save Draft";
+      }
+    }
+
+    publishToggle.addEventListener("click", () => {
+      isPublishImmediate = !isPublishImmediate;
+      updateToggleUI();
+    });
+
+    audienceSelect.addEventListener("change", () => {
+      const info = audienceReach[audienceSelect.value] || audienceReach["All Users"];
+      reachCount.textContent = info.count;
+      reachDesc.textContent = info.desc;
+    });
+
+    scrollToFormBtn.addEventListener("click", () => {
+      resetForm();
+      document.getElementById("announcement-form-card").scrollIntoView({ behavior: "smooth" });
+      titleInput.focus();
+    });
+
+    function resetForm() {
+      editIdInput.value = "";
+      form.reset();
+      isPublishImmediate = true;
+      updateToggleUI();
+      formHeading.textContent = "Create New Announcement";
+      resetFormBtn.classList.add("hidden");
+      const info = audienceReach["All Users"];
+      reachCount.textContent = info.count;
+      reachDesc.textContent = info.desc;
+    }
+
+    resetFormBtn.addEventListener("click", resetForm);
+
+    function renderTable(filterText = "") {
+      const filtered = announcements.filter(a =>
+        a.title.toLowerCase().includes(filterText.toLowerCase()) ||
+        a.audience.toLowerCase().includes(filterText.toLowerCase())
+      );
+
+      if (filtered.length === 0) {
+        tableBody.innerHTML = `
+          <tr>
+            <td colspan="5" class="py-space-xl text-center font-body-md text-body-md text-on-surface-variant">
+              No announcements found matching your filter.
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      tableBody.innerHTML = filtered.map(item => {
+        const isPublished = item.status === "Published";
+        const statusBadge = isPublished
+          ? `<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-primary/10 text-primary font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Published</span>`
+          : `<span class="inline-flex items-center gap-1.5 px-space-sm py-space-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant"></span>Draft</span>`;
+
+        return `
+          <tr class="hover:bg-surface-container-low/60 transition-colors">
+            <td class="py-space-md px-space-md">
+              <div class="font-label-lg text-label-lg text-on-surface">${item.title}</div>
+              <div class="font-body-sm text-body-sm text-on-surface-variant truncate max-w-md">${item.message}</div>
+            </td>
+            <td class="py-space-md px-space-md">
+              <span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">${item.audience}</span>
+            </td>
+            <td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface-variant">${item.date}</td>
+            <td class="py-space-md px-space-md">${statusBadge}</td>
+            <td class="py-space-md px-space-md text-right">
+              <div class="inline-flex items-center gap-space-xs">
+                <button type="button" onclick="window.editAnnouncement(${item.id})" aria-label="Edit" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">edit</span>
+                </button>
+                <button type="button" onclick="window.deleteAnnouncement(${item.id})" aria-label="Delete" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">delete</span>
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    window.editAnnouncement = function (id) {
+      const item = announcements.find(a => a.id === id);
+      if (!item) return;
+      editIdInput.value = item.id;
+      titleInput.value = item.title;
+      audienceSelect.value = item.audience;
+      messageInput.value = item.message;
+      isPublishImmediate = item.status === "Published";
+      updateToggleUI();
+      formHeading.textContent = "Edit Announcement";
+      resetFormBtn.classList.remove("hidden");
+      const info = audienceReach[item.audience] || audienceReach["All Users"];
+      reachCount.textContent = info.count;
+      reachDesc.textContent = info.desc;
+      document.getElementById("announcement-form-card").scrollIntoView({ behavior: "smooth" });
+    };
+
+    window.deleteAnnouncement = function (id) {
+      announcements = announcements.filter(a => a.id !== id);
+      if (String(editIdInput.value) === String(id)) {
+        resetForm();
+      }
+      renderTable(searchInput.value);
+    };
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const title = titleInput.value.trim();
+      const audience = audienceSelect.value;
+      const message = messageInput.value.trim();
+      if (!title || !message) return;
+
+      const status = isPublishImmediate ? "Published" : "Draft";
+      const date = isPublishImmediate
+        ? new Date().toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })
+        : "—";
+
+      if (editIdInput.value) {
+        const id = Number(editIdInput.value);
+        announcements = announcements.map(a =>
+          a.id === id ? { ...a, title, audience, message, status, date } : a
+        );
+      } else {
+        announcements.unshift({
+          id: Date.now(),
+          title,
+          audience,
+          message,
+          date,
+          status
+        });
+      }
+
+      resetForm();
+      renderTable(searchInput.value);
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      renderTable(e.target.value);
+    });
+
+    renderTable();
+  })();
+</script></main></div></body></html>

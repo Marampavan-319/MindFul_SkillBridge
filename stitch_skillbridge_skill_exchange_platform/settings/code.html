@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>SkillBridge</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0" id="sidebar"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span></a><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><nav class="flex-1 overflow-y-auto px-space-md py-space-lg space-y-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Main Menu</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="discover-people" href="#"><span class="material-symbols-outlined text-[20px]">explore</span><span>Discover People</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-skills" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>My Skills</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>My Exchanges</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="learning-sessions" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Learning Sessions</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span><span>Messages</span></span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">3</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span>Notifications</span></span><span class="px-space-xs py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">5</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Community</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews-and-reputation" href="#"><span class="material-symbols-outlined text-[20px]">star_outline</span><span>Reviews &amp; Reputation</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Community</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[20px]">person_outline</span><span>My Profile</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-support" href="#"><span class="material-symbols-outlined text-[20px]">help_outline</span><span>Help &amp; Support</span></a></div></div></nav></aside><div class="lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1"><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><div class="lg:hidden flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/></div><div class="relative w-full max-w-md hidden sm:block"><span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search skills, peers, or sessions..." type="search"/></div></div><div class="flex items-center gap-space-sm"><a aria-label="Messages" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span></a><a aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></a><a aria-label="Settings" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span></a><div class="relative group"><button class="flex items-center gap-space-sm p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant hidden sm:inline">expand_more</span></button><div class="hidden group-hover:block absolute right-0 mt-1 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_10px_25px_rgba(23,43,42,0.1)] py-space-xs z-50"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[18px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a><div class="my-space-xs border-t border-outline-variant"></div><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-error hover:bg-error-container hover:text-on-error-container" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Logout</span></a></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-lg"><div class="flex flex-col w-full">
+<div class="w-full max-w-6xl mx-auto py-space-lg">
+<div class="flex flex-col lg:flex-row gap-space-lg items-start">
+<aside class="w-full lg:w-72 shrink-0 bg-surface-container-lowest rounded-xl shadow-sm p-space-md lg:sticky lg:top-24">
+<div class="px-space-sm pb-space-md">
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Settings</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mt-space-xs">Preferences</h2>
+</div>
+<nav class="flex flex-row lg:flex-col gap-space-xs overflow-x-auto pb-space-xs lg:pb-0" id="settings-nav">
+<button class="settings-nav-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary-container transition-colors whitespace-nowrap text-left w-full" data-target="panel-account" type="button">
+<span class="material-symbols-outlined text-[20px]">manage_accounts</span>
+<span>Account Settings</span>
+</button>
+<button class="settings-nav-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors whitespace-nowrap text-left w-full" data-target="panel-security" type="button">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+<span>Security</span>
+</button>
+<button class="settings-nav-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors whitespace-nowrap text-left w-full" data-target="panel-notifications" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+<span>Notification Preferences</span>
+</button>
+<button class="settings-nav-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors whitespace-nowrap text-left w-full" data-target="panel-privacy" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+<span>Privacy Settings</span>
+</button>
+<button class="settings-nav-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors whitespace-nowrap text-left w-full" data-target="panel-blocked" type="button">
+<span class="material-symbols-outlined text-[20px]">block</span>
+<span>Blocked Users</span>
+</button>
+<button class="settings-nav-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-error hover:bg-error-container hover:text-on-error-container transition-colors whitespace-nowrap text-left w-full" data-target="panel-management" type="button">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span>Account Management</span>
+</button>
+</nav>
+<div class="hidden lg:block mt-space-lg p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">verified_user</span>
+<span class="font-label-md text-label-md text-on-surface">Profile Strength</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full mt-space-sm overflow-hidden">
+<div class="h-full w-4/5 bg-primary rounded-full"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">80% complete · 2FA recommended</p>
+</div>
+</aside>
+<div class="flex-1 min-w-0 w-full space-y-space-lg">
+<div class="hidden items-center justify-between gap-space-md p-space-md rounded-xl bg-primary-container text-on-primary-container shadow-md transition-all" id="save-toast">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span class="font-label-lg text-label-lg" id="save-toast-text">Your changes have been saved successfully.</span>
+</div>
+<button class="p-space-xs rounded-lg hover:bg-primary/20 transition-colors" onclick="document.getElementById('save-toast').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<section class="settings-panel bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-xl" id="panel-account">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">01 / Profile</span>
+<h1 class="font-headline-md text-headline-md text-on-surface mt-space-xs">Account Settings</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Manage your personal details, primary email, and password.</p>
+</div>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors shadow-sm self-start sm:self-auto" onclick="showSaveToast('Account settings updated.')" type="button">
+              Save Changes
+            </button>
+</div>
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg p-space-md rounded-xl bg-surface-container-low">
+<img class="w-20 h-20 rounded-full object-cover shadow-sm shrink-0" data-alt="Warm, natural portrait of a smiling young professional mentor in a bright minimalist studio, soft daylight, neutral sage and cream tones, clean modern SaaS aesthetic, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5FGTWXRpI6JuwEGFZ-uNAiawOQnqZbpVXko1ibHeoPmGfCoZ8WvFlS-A0lJ5cRRuMguUIVcPCe7x2t2fVctw9x84_au-jEUid8MP0ZcARfvKUci5mr_58PIWTc2yQE8Ic9DVKSGbVbBnR8jG3d34hGFhvsRR0Lfk6NWbjTbWI9Cp5G8hqrSa6rvLzIz38lD1OIFbU06C7iJD6Bsm_VCB0j5yyTAIz4zFt2Ie6uqw"/>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface">Maya Lin</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Product Designer &amp; Frontend Mentor · San Francisco, CA</p>
+<div class="flex flex-wrap gap-space-sm mt-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors" type="button">Change Photo</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">Remove</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface">Full Name</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container" type="text" value="Maya Lin"/>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface">Display Handle</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container" type="text" value="@mayalin_design"/>
+</div>
+<div class="space-y-space-xs md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface">Email Address</label>
+<div class="flex flex-col sm:flex-row gap-space-sm">
+<input class="flex-1 px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container" type="email" value="maya.lin@skillbridge.io"/>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shrink-0">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+                  Verified
+                </span>
+</div>
+</div>
+<div class="space-y-space-xs md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface">Short Bio</label>
+<textarea class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container" rows="3">Teaching design systems, Figma prototyping, and accessible CSS. Looking to learn Python data visualization.</textarea>
+</div>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container-low space-y-space-md">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Change Password</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Use a strong password of at least 12 characters.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface">Current Password</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none" placeholder="••••••••••••" type="password"/>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface">New Password</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none" placeholder="••••••••••••" type="password"/>
+</div>
+<div class="space-y-space-xs">
+<label class="block font-label-md text-label-md text-on-surface">Confirm New Password</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:outline-none" placeholder="••••••••••••" type="password"/>
+</div>
+</div>
+</div>
+</section>
+<section class="settings-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-xl" id="panel-security">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">02 / Access</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-space-xs">Security &amp; Active Sessions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Monitor where your account is signed in and revoke unfamiliar devices.</p>
+</div>
+<button class="px-space-md py-space-sm rounded-lg bg-error-container text-on-error-container font-label-lg text-label-lg hover:bg-error hover:text-on-error transition-colors self-start sm:self-auto" onclick="signOutOtherDevices()" type="button">
+              Sign Out Other Devices
+            </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-space-md">
+<svg class="w-12 h-12 text-primary shrink-0" viewbox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="85, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<div>
+<p class="font-title-md text-title-md text-on-surface">85% Secure</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3 active sessions</p>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low md:col-span-2 flex items-center justify-between gap-space-md">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Two-Factor Authentication</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Add an extra layer of protection using an authenticator app.</p>
+</div>
+<button class="px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors shrink-0" onclick="showSaveToast('2FA setup modal opened.')" type="button">Enable 2FA</button>
+</div>
+</div>
+<div class="space-y-space-sm" id="sessions-list">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">laptop_mac</span>
+</div>
+<div>
+<div class="flex items-center gap-space-sm">
+<p class="font-title-md text-title-md text-on-surface">MacBook Pro 16″ · Chrome</p>
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">Current</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">San Francisco, US · Active now</p>
+</div>
+</div>
+</div>
+<div class="other-session flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">iPhone 15 Pro · SkillBridge iOS</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">San Francisco, US · 2 hours ago</p>
+</div>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-error-container hover:text-on-error-container transition-colors self-start sm:self-auto" onclick="this.closest('.other-session').remove(); showSaveToast('Device signed out.');" type="button">Sign Out</button>
+</div>
+<div class="other-session flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-on-surface flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">tablet_mac</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">iPad Air · Safari</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Oakland, US · Yesterday at 6:42 PM</p>
+</div>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-error-container hover:text-on-error-container transition-colors self-start sm:self-auto" onclick="this.closest('.other-session').remove(); showSaveToast('Device signed out.');" type="button">Sign Out</button>
+</div>
+</div>
+</section>
+<section class="settings-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-xl" id="panel-notifications">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">03 / Alerts</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-space-xs">Notification Preferences</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Choose which updates you receive in-app and via email.</p>
+</div>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors shadow-sm self-start sm:self-auto" onclick="showSaveToast('Notification preferences saved.')" type="button">
+              Save Changes
+            </button>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Exchange Requests</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Notify when a peer proposes or accepts a skill exchange.</p>
+</div>
+<button aria-checked="true" class="toggle-btn w-12 h-7 rounded-full bg-primary p-1 transition-colors flex items-center justify-end shrink-0" onclick="toggleSwitch(this)" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-on-primary shadow-sm"></span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Direct Messages</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Instant alerts for new peer chat messages.</p>
+</div>
+<button aria-checked="true" class="toggle-btn w-12 h-7 rounded-full bg-primary p-1 transition-colors flex items-center justify-end shrink-0" onclick="toggleSwitch(this)" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-on-primary shadow-sm"></span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Learning Session Reminders</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Reminders 24 hours and 15 minutes before scheduled sessions.</p>
+</div>
+<button aria-checked="true" class="toggle-btn w-12 h-7 rounded-full bg-primary p-1 transition-colors flex items-center justify-end shrink-0" onclick="toggleSwitch(this)" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-on-primary shadow-sm"></span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Reviews &amp; Endorsements</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Know when a learner leaves feedback on your mentorship.</p>
+</div>
+<button aria-checked="false" class="toggle-btn w-12 h-7 rounded-full bg-surface-container-high p-1 transition-colors flex items-center justify-start shrink-0" onclick="toggleSwitch(this)" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm"></span>
+</button>
+</div>
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Weekly Email Digest</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Curated summary of new peers matching your wanted skills.</p>
+</div>
+<button aria-checked="true" class="toggle-btn w-12 h-7 rounded-full bg-primary p-1 transition-colors flex items-center justify-end shrink-0" onclick="toggleSwitch(this)" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-on-primary shadow-sm"></span>
+</button>
+</div>
+</div>
+</section>
+<section class="settings-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-xl" id="panel-privacy">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">04 / Visibility</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-space-xs">Privacy Settings</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Control who can discover your profile and view your learning availability.</p>
+</div>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors shadow-sm self-start sm:self-auto" onclick="showSaveToast('Privacy settings updated.')" type="button">
+              Save Changes
+            </button>
+</div>
+<div class="space-y-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low space-y-space-sm">
+<p class="font-title-md text-title-md text-on-surface">Profile Visibility</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select who can see your skills, bio, and session reviews.</p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<label class="flex items-center gap-space-sm p-space-md rounded-lg bg-surface-container-lowest cursor-pointer shadow-sm">
+<input checked="" class="accent-primary w-4 h-4" name="visibility" type="radio" value="public"/>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Public</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">All SkillBridge peers</p>
+</div>
+</label>
+<label class="flex items-center gap-space-sm p-space-md rounded-lg bg-surface-container-lowest cursor-pointer shadow-sm">
+<input class="accent-primary w-4 h-4" name="visibility" type="radio" value="connections"/>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Connections</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Past &amp; active peers</p>
+</div>
+</label>
+<label class="flex items-center gap-space-sm p-space-md rounded-lg bg-surface-container-lowest cursor-pointer shadow-sm">
+<input class="accent-primary w-4 h-4" name="visibility" type="radio" value="private"/>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Private</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hidden from search</p>
+</div>
+</label>
+</div>
+</div>
+<div class="flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Show Weekly Availability</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Allow peers to see your open time slots before sending an exchange request.</p>
+</div>
+<button aria-checked="true" class="toggle-btn w-12 h-7 rounded-full bg-primary p-1 transition-colors flex items-center justify-end shrink-0" onclick="toggleSwitch(this)" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-on-primary shadow-sm"></span>
+</button>
+</div>
+</div>
+</section>
+<section class="settings-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-xl" id="panel-blocked">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">05 / Moderation</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-space-xs">Blocked Users</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Blocked peers cannot message you, view your availability, or request skill exchanges.</p>
+</div>
+<div class="space-y-space-sm" id="blocked-list">
+<div class="blocked-row flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md min-w-0">
+<img class="w-11 h-11 rounded-full object-cover shrink-0" data-alt="Minimalist studio headshot of a young man in a charcoal crewneck sweater against a soft neutral gray backdrop, natural lighting, clean modern SaaS avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIQ2y1U_HzOW0sCIZgehM9KUbnbv6VV7m4t-5vO0WgSXcL2NiyS5xdJ9xJNuvwOPwIdIJj1JBKZcm8JJokbrEVsJZUrjqxWH27W8SbDmlacnRtaq0_2_L__xuB36A6AgI0k5PEoc6e01dc5LLfW9TIqVeWLsASwPFp0HB5_xiNt3GnAdRGZloBJ2rsp2sPlxaG13d28h_uXMGTEkT0lGI97PTGMZRDjuBNGs0Wu0U"/>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-on-surface truncate">Marcus Vance</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">@mvance_dev · Blocked Oct 12, 2024</p>
+</div>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-container hover:text-on-primary-container transition-colors shrink-0" onclick="unblockUser(this, 'Marcus Vance')" type="button">
+                Unblock
+              </button>
+</div>
+<div class="blocked-row flex items-center justify-between gap-space-md p-space-md rounded-xl bg-surface-container-low">
+<div class="flex items-center gap-space-md min-w-0">
+<img class="w-11 h-11 rounded-full object-cover shrink-0" data-alt="Clean editorial portrait of a woman with glasses in a bright modern office, soft teal and warm white tones, natural daylight, SaaS profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcGFIuHfp-AjBAK5CSoouE7z1mbt8tc5q85gXDNxdLTbSoSUG_99G5lvZxlRvOPyxhtsAABBqSOwkbJpSHKVdNRTpAxcWrEXBvgtky5An12qpvSxA2aBwsDhfcITOZeK0aRVRz1kes6ZRH9l4owcwWnXlSxU1K0S7Ov9hfqo4zFd1aTAX_dj4rplc3YqXmRw6MrQbBnCLK4CnDsAvVKZez3Gaadxzi4py9pSwW9fQ"/>
+<div class="min-w-0">
+<p class="font-title-md text-title-md text-on-surface truncate">Elena Rostova</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">@erostova_ux · Blocked Sep 28, 2024</p>
+</div>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-primary-container hover:text-on-primary-container transition-colors shrink-0" onclick="unblockUser(this, 'Elena Rostova')" type="button">
+                Unblock
+              </button>
+</div>
+</div>
+<div class="hidden p-space-xl rounded-xl bg-surface-container-low text-center" id="blocked-empty">
+<span class="material-symbols-outlined text-on-surface-variant text-[32px]">check_circle</span>
+<p class="font-title-md text-title-md text-on-surface mt-space-sm">No blocked users</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">You haven't blocked any peers on SkillBridge.</p>
+</div>
+</section>
+<section class="settings-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg space-y-space-xl" id="panel-management">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-error">06 / Danger Zone</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mt-space-xs">Account Management</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Temporarily pause your profile or permanently remove your SkillBridge account.</p>
+</div>
+<div class="space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-lg rounded-xl bg-surface-container-low">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Deactivate Account</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Hide your profile and pause all exchange requests. You can reactivate anytime by signing back in.</p>
+</div>
+<button class="px-space-lg py-space-sm rounded-lg bg-error-container text-on-error-container font-label-lg text-label-lg hover:bg-error hover:text-on-error transition-colors shrink-0 self-start sm:self-auto" onclick="showSaveToast('Deactivation confirmation email sent.')" type="button">
+                Deactivate Account
+              </button>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md p-space-lg rounded-xl bg-error-container/40">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Delete Account Permanently</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Permanently erase your profile, learning history, reviews, and messages. This action cannot be undone.</p>
+</div>
+<button class="px-space-lg py-space-sm rounded-lg bg-error text-on-error font-label-lg text-label-lg hover:opacity-90 transition-opacity shrink-0 self-start sm:self-auto shadow-sm" onclick="document.getElementById('delete-confirm').classList.remove('hidden')" type="button">
+                Delete Account
+              </button>
+</div>
+<div class="hidden p-space-md rounded-xl bg-error-container text-on-error-container flex flex-col sm:flex-row sm:items-center justify-between gap-space-md" id="delete-confirm">
+<p class="font-label-lg text-label-lg">Are you sure? All data will be permanently deleted.</p>
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md" onclick="document.getElementById('delete-confirm').classList.add('hidden')" type="button">Cancel</button>
+<button class="px-space-md py-space-xs rounded-lg bg-error text-on-error font-label-md text-label-md" onclick="document.getElementById('delete-confirm').classList.add('hidden'); showSaveToast('Account deletion scheduled.');" type="button">Confirm Delete</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+<script>
+  const navButtons = document.querySelectorAll('.settings-nav-btn');
+  const panels = document.querySelectorAll('.settings-panel');
+
+  navButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.getAttribute('data-target');
+
+      navButtons.forEach((b) => {
+        const isDanger = b.getAttribute('data-target') === 'panel-management';
+        b.classList.remove('bg-primary-container', 'text-on-primary-container', 'bg-error', 'text-on-error');
+        if (isDanger) {
+          b.classList.add('text-error');
+        } else {
+          b.classList.add('text-on-surface-variant');
+        }
+      });
+
+      if (targetId === 'panel-management') {
+        btn.classList.remove('text-error');
+        btn.classList.add('bg-error', 'text-on-error');
+      } else {
+        btn.classList.remove('text-on-surface-variant');
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+      }
+
+      panels.forEach((panel) => {
+        if (panel.id === targetId) {
+          panel.classList.remove('hidden');
+        } else {
+          panel.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  function showSaveToast(message) {
+    const toast = document.getElementById('save-toast');
+    const toastText = document.getElementById('save-toast-text');
+    toastText.textContent = message;
+    toast.classList.remove('hidden');
+    toast.classList.add('flex');
+    clearTimeout(window.toastTimer);
+    window.toastTimer = setTimeout(() => {
+      toast.classList.add('hidden');
+      toast.classList.remove('flex');
+    }, 4000);
+  }
+
+  function toggleSwitch(btn) {
+    const isChecked = btn.getAttribute('aria-checked') === 'true';
+    const knob = btn.querySelector('span');
+    if (isChecked) {
+      btn.setAttribute('aria-checked', 'false');
+      btn.classList.remove('bg-primary', 'justify-end');
+      btn.classList.add('bg-surface-container-high', 'justify-start');
+      knob.classList.remove('bg-on-primary');
+      knob.classList.add('bg-surface-container-lowest');
+    } else {
+      btn.setAttribute('aria-checked', 'true');
+      btn.classList.remove('bg-surface-container-high', 'justify-start');
+      btn.classList.add('bg-primary', 'justify-end');
+      knob.classList.remove('bg-surface-container-lowest');
+      knob.classList.add('bg-on-primary');
+    }
+  }
+
+  function signOutOtherDevices() {
+    document.querySelectorAll('.other-session').forEach((el) => el.remove());
+    showSaveToast('Signed out from all other devices.');
+  }
+
+  function unblockUser(btn, name) {
+    btn.closest('.blocked-row').remove();
+    const remaining = document.querySelectorAll('.blocked-row').length;
+    if (remaining === 0) {
+      document.getElementById('blocked-empty').classList.remove('hidden');
+    }
+    showSaveToast(name + ' has been unblocked.');
+  }
+</script></main></div></body></html>

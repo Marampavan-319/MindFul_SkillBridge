@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm border-b border-outline-variant"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Navigation</span></div><nav class="flex-1 overflow-y-auto px-space-md py-space-md space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="user-management" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span>User Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="skill-management" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Skill Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="exchange-management" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>Exchange Management</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="session-management" href="#"><span class="material-symbols-outlined text-[20px]">event</span><span>Session Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reviews-management" href="#"><span class="material-symbols-outlined text-[20px]">reviews</span><span>Reviews Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reports-and-moderation" href="#"><span class="material-symbols-outlined text-[20px]">gavel</span><span>Reports and Moderation</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="announcements" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span>Announcements</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Admin Settings</span></a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-outline-variant z-40 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span><span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Admin</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm bg-surface-container-low border border-outline-variant rounded-lg px-space-md py-space-xs w-64"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span><input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant focus:outline-none w-full" placeholder="Global search..." type="text"/></div><button aria-label="Notifications" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button aria-label="Admin profile" class="flex items-center gap-space-sm p-space-xs rounded-lg hover:bg-surface-container-low transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span></button></div></header><main class="relative pt-16 bg-surface w-full px-8"><div class="flex flex-col w-full gap-space-xl pb-space-xl">
+<!-- Top Editorial Header & Action -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pt-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Session Operations / Live Schedule</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Session Management</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">Monitor peer-to-peer learning sessions, track completion metrics, and inspect participant schedules across the platform.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container-low transition-colors" id="exportCsvBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">download</span>
+<span>Export Report</span>
+</button>
+<button class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>New Session</span>
+</button>
+</div>
+</div>
+<!-- Bento KPI Strip -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Card 1: Total Sessions with Sparkline -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Total Sessions</span>
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">+14.2%</span>
+</div>
+<div class="flex items-end justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface">1,284</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Last 30 days</span>
+</div>
+<svg aria-hidden="true" class="w-24 h-10 text-primary" fill="none" viewbox="0 0 96 40">
+<path d="M2 34C14 34 18 22 28 24C38 26 44 14 54 16C64 18 70 8 80 10C86 11 90 4 94 2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<path d="M2 34C14 34 18 22 28 24C38 26 44 14 54 16C64 18 70 8 80 10C86 11 90 4 94 2V38H2V34Z" fill="currentColor" fill-opacity="0.1"></path>
+</svg>
+</div>
+</div>
+<!-- Card 2: Upcoming Sessions -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Upcoming</span>
+<div class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">event_upcoming</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface">42</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">12 scheduled today</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Active queue</span>
+</div>
+</div>
+<!-- Card 3: Completion Rate with Donut -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Completion Rate</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Target 90%</span>
+</div>
+<div class="flex items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface">92.4%</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">+2.1% vs last month</span>
+</div>
+<svg aria-hidden="true" class="w-12 h-12 text-primary -rotate-90" viewbox="0 0 48 48">
+<circle cx="24" cy="24" fill="none" r="18" stroke="currentColor" stroke-opacity="0.15" stroke-width="5"></circle>
+<circle cx="24" cy="24" fill="none" r="18" stroke="currentColor" stroke-dasharray="113" stroke-dashoffset="9" stroke-linecap="round" stroke-width="5"></circle>
+</svg>
+</div>
+</div>
+<!-- Card 4: Cancelled / Avg Duration -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Cancelled</span>
+<span class="px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">3.8%</span>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface">18</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Avg. duration 54 min</span>
+</div>
+<span class="material-symbols-outlined text-[24px] text-on-surface-variant/40">timer</span>
+</div>
+</div>
+</div>
+<!-- Controls Bar: Tabs + Search & Filters -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Tabs -->
+<div aria-label="Session status filter" class="flex items-center gap-space-xs bg-surface-container-low p-space-xs rounded-lg overflow-x-auto" role="tablist">
+<button aria-selected="true" class="session-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap" data-tab="all" role="tab" type="button">
+        All Sessions <span class="ml-space-xs px-space-xs rounded-full bg-on-primary/20 text-on-primary font-label-sm text-label-sm" id="count-all">8</span>
+</button>
+<button aria-selected="false" class="session-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-tab="Upcoming" role="tab" type="button">
+        Upcoming <span class="ml-space-xs px-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm" id="count-upcoming">3</span>
+</button>
+<button aria-selected="false" class="session-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-tab="Completed" role="tab" type="button">
+        Completed <span class="ml-space-xs px-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm" id="count-completed">3</span>
+</button>
+<button aria-selected="false" class="session-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap" data-tab="Cancelled" role="tab" type="button">
+        Cancelled <span class="ml-space-xs px-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm" id="count-cancelled">2</span>
+</button>
+</div>
+<!-- Search & Filter Controls -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm">
+<div class="flex items-center gap-space-sm bg-surface-container-low rounded-lg px-space-md py-space-sm min-w-0 sm:w-64">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">search</span>
+<input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant focus:outline-none w-full" id="sessionSearch" placeholder="Search ID, title, skill, user..." type="text"/>
+</div>
+<select aria-label="Filter by skill" class="bg-surface-container-low rounded-lg px-space-md py-space-sm font-body-sm text-body-sm text-on-surface focus:outline-none cursor-pointer" id="skillFilter">
+<option value="all">All Skills</option>
+<option value="UX Research">UX Research</option>
+<option value="React &amp; TypeScript">React &amp; TypeScript</option>
+<option value="Product Strategy">Product Strategy</option>
+<option value="Data Visualization">Data Visualization</option>
+<option value="Public Speaking">Public Speaking</option>
+</select>
+<select aria-label="Filter by duration" class="bg-surface-container-low rounded-lg px-space-md py-space-sm font-body-sm text-body-sm text-on-surface focus:outline-none cursor-pointer" id="durationFilter">
+<option value="all">Any Duration</option>
+<option value="30 min">30 min</option>
+<option value="45 min">45 min</option>
+<option value="60 min">60 min</option>
+<option value="90 min">90 min</option>
+</select>
+</div>
+</div>
+<!-- Data Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-md px-space-lg">Session ID</th>
+<th class="py-space-md px-space-md">Session Title</th>
+<th class="py-space-md px-space-md">Participants</th>
+<th class="py-space-md px-space-md">Skill</th>
+<th class="py-space-md px-space-md">Date &amp; Time</th>
+<th class="py-space-md px-space-md">Duration</th>
+<th class="py-space-md px-space-md">Status</th>
+<th class="py-space-md px-space-lg text-right">Action</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="sessionsTableBody">
+<!-- Populated by JS -->
+</tbody>
+</table>
+</div>
+<!-- Empty State -->
+<div class="hidden flex-col items-center justify-center py-space-xl px-space-lg text-center gap-space-sm" id="emptyState">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">event_busy</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface">No sessions match your filters</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Try adjusting your search query or switching tabs.</p>
+</div>
+<!-- Table Footer -->
+<div class="bg-surface-container-low/60 px-space-lg py-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="showingCount">Showing 8 of 8 sessions</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-space-xs rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shadow-sm hover:bg-surface-container transition-colors" type="button">Previous</button>
+<button class="px-space-sm py-space-xs rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm" type="button">1</button>
+<button class="px-space-sm py-space-xs rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shadow-sm hover:bg-surface-container transition-colors" type="button">Next</button>
+</div>
+</div>
+</div>
+</div>
+<!-- View Details Slide-over Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-end bg-on-surface/30 backdrop-blur-sm" id="sessionModal">
+<div class="bg-surface-container-lowest w-full max-w-lg h-full shadow-xl p-space-lg flex flex-col justify-between overflow-y-auto">
+<div class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md px-space-sm py-space-xs rounded-lg bg-surface-container-low text-on-surface-variant" id="modalSessionId">SB-8492</span>
+<span class="px-space-sm py-space-xs rounded-full font-label-sm text-label-sm" id="modalStatusBadge">Upcoming</span>
+</div>
+<button aria-label="Close details" class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" id="closeModalBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface" id="modalTitle">Session Title</h2>
+<p class="font-label-lg text-label-lg text-primary" id="modalSkill">Skill Name</p>
+</div>
+<div class="grid grid-cols-2 gap-space-md bg-surface-container-low rounded-xl p-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Date &amp; Time</span>
+<span class="font-label-lg text-label-lg text-on-surface" id="modalDateTime">Oct 24, 2025 • 14:00</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Duration</span>
+<span class="font-label-lg text-label-lg text-on-surface" id="modalDuration">60 min</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Participants</span>
+<div class="flex flex-col gap-space-sm" id="modalParticipants">
+<!-- Populated by JS -->
+</div>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Session Notes</span>
+<p class="font-body-md text-body-md text-on-surface-variant bg-surface-container-low rounded-xl p-space-md" id="modalNotes">
+          Peer-to-peer exchange focused on practical portfolio critique and actionable feedback.
+        </p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-lg">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg hover:bg-surface-container transition-colors" id="closeModalFooterBtn" type="button">Close</button>
+<button class="px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors" type="button">Open Session Log</button>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const sessionsData = [
+      {
+        id: 'SB-8492',
+        title: 'User Interview Synthesis Workshop',
+        format: '1-on-1 Video',
+        mentor: 'Elena Rostova',
+        learner: 'Marcus Vance',
+        skill: 'UX Research',
+        dateTime: 'Oct 24, 2025 • 14:00',
+        duration: '60 min',
+        status: 'Upcoming',
+        notes: 'Reviewing affinity mapping techniques and synthesizing 12 user interview transcripts into actionable product insights.'
+      },
+      {
+        id: 'SB-8491',
+        title: 'TypeScript Generics Deep Dive',
+        format: '1-on-1 Video',
+        mentor: 'Devon Brooks',
+        learner: 'Sora Takahashi',
+        skill: 'React & TypeScript',
+        dateTime: 'Oct 24, 2025 • 16:30',
+        duration: '45 min',
+        status: 'Upcoming',
+        notes: 'Hands-on pairing session refactoring React hooks with strict TypeScript generics and discriminated unions.'
+      },
+      {
+        id: 'SB-8488',
+        title: 'Executive Storytelling & Pitching',
+        format: 'Group (4)',
+        mentor: 'Amara Okafor',
+        learner: 'Liam Chen +3',
+        skill: 'Public Speaking',
+        dateTime: 'Oct 25, 2025 • 10:00',
+        duration: '90 min',
+        status: 'Upcoming',
+        notes: 'Interactive workshop on structuring product narratives for executive stakeholders.'
+      },
+      {
+        id: 'SB-8479',
+        title: 'OKR Alignment & Roadmap Prioritization',
+        format: '1-on-1 Video',
+        mentor: 'Julian Mercer',
+        learner: 'Priya Nair',
+        skill: 'Product Strategy',
+        dateTime: 'Oct 22, 2025 • 11:00',
+        duration: '60 min',
+        status: 'Completed',
+        notes: 'Completed Q4 roadmap scoring matrix and aligned cross-functional engineering milestones.'
+      },
+      {
+        id: 'SB-8474',
+        title: 'Interactive Dashboards with D3',
+        format: '1-on-1 Video',
+        mentor: 'Sora Takahashi',
+        learner: 'Noah Lindqvist',
+        skill: 'Data Visualization',
+        dateTime: 'Oct 21, 2025 • 15:00',
+        duration: '60 min',
+        status: 'Completed',
+        notes: 'Built responsive SVG bar and line charts with accessible tooltips and smooth transitions.'
+      },
+      {
+        id: 'SB-8469',
+        title: 'Usability Testing Script Review',
+        format: '1-on-1 Video',
+        mentor: 'Elena Rostova',
+        learner: 'Chloe Dubois',
+        skill: 'UX Research',
+        dateTime: 'Oct 20, 2025 • 09:30',
+        duration: '30 min',
+        status: 'Completed',
+        notes: 'Refined task prompts to eliminate leading questions ahead of moderated usability testing.'
+      },
+      {
+        id: 'SB-8465',
+        title: 'State Management Patterns in React',
+        format: '1-on-1 Video',
+        mentor: 'Devon Brooks',
+        learner: 'Mateo Silva',
+        skill: 'React & TypeScript',
+        dateTime: 'Oct 19, 2025 • 13:00',
+        duration: '45 min',
+        status: 'Cancelled',
+        notes: 'Cancelled by learner 12 hours prior due to scheduling conflict; credit refunded.'
+      },
+      {
+        id: 'SB-8460',
+        title: 'B2B Pricing Tier Strategy',
+        format: '1-on-1 Video',
+        mentor: 'Julian Mercer',
+        learner: 'Hannah Kim',
+        skill: 'Product Strategy',
+        dateTime: 'Oct 18, 2025 • 17:00',
+        duration: '60 min',
+        status: 'Cancelled',
+        notes: 'Cancelled due to mentor illness; rescheduled for next week.'
+      }
+    ];
+
+    let activeTab = 'all';
+    const tbody = document.getElementById('sessionsTableBody');
+    const emptyState = document.getElementById('emptyState');
+    const showingCount = document.getElementById('showingCount');
+    const searchInput = document.getElementById('sessionSearch');
+    const skillFilter = document.getElementById('skillFilter');
+    const durationFilter = document.getElementById('durationFilter');
+
+    function getStatusBadge(status) {
+      if (status === 'Upcoming') {
+        return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-on-secondary-container"></span>Upcoming</span>';
+      }
+      if (status === 'Completed') {
+        return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-on-primary-fixed"></span>Completed</span>';
+      }
+      return '<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-on-error-container"></span>Cancelled</span>';
+    }
+
+    function renderTable() {
+      const query = searchInput.value.trim().toLowerCase();
+      const skill = skillFilter.value;
+      const duration = durationFilter.value;
+
+      const filtered = sessionsData.filter(item => {
+        const matchesTab = activeTab === 'all' || item.status === activeTab;
+        const matchesSkill = skill === 'all' || item.skill === skill;
+        const matchesDuration = duration === 'all' || item.duration === duration;
+        const matchesQuery = !query ||
+          item.id.toLowerCase().includes(query) ||
+          item.title.toLowerCase().includes(query) ||
+          item.mentor.toLowerCase().includes(query) ||
+          item.learner.toLowerCase().includes(query) ||
+          item.skill.toLowerCase().includes(query);
+        return matchesTab && matchesSkill && matchesDuration && matchesQuery;
+      });
+
+      tbody.innerHTML = '';
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+      } else {
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+      }
+
+      filtered.forEach((item, idx) => {
+        const rowBg = idx % 2 === 1 ? 'bg-surface-container-low/30' : 'bg-surface-container-lowest';
+        const tr = document.createElement('tr');
+        tr.className = `${rowBg} hover:bg-surface-container-low transition-colors`;
+        tr.innerHTML = `
+          <td class="py-space-md px-space-lg font-label-md text-label-md text-on-surface-variant whitespace-nowrap">${item.id}</td>
+          <td class="py-space-md px-space-md">
+            <div class="flex flex-col min-w-0">
+              <span class="font-label-lg text-label-lg text-on-surface truncate">${item.title}</span>
+              <span class="font-body-sm text-body-sm text-on-surface-variant">${item.format}</span>
+            </div>
+          </td>
+          <td class="py-space-md px-space-md">
+            <div class="flex items-center gap-space-sm">
+              <div class="flex -space-x-2">
+                <div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm shadow-sm">${item.mentor.charAt(0)}</div>
+                <div class="w-7 h-7 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-sm text-label-sm shadow-sm">${item.learner.charAt(0)}</div>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <span class="font-body-sm text-body-sm text-on-surface truncate">${item.mentor}</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant truncate">with ${item.learner}</span>
+              </div>
+            </div>
+          </td>
+          <td class="py-space-md px-space-md whitespace-nowrap">
+            <span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">${item.skill}</span>
+          </td>
+          <td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface whitespace-nowrap">${item.dateTime}</td>
+          <td class="py-space-md px-space-md font-body-sm text-body-sm text-on-surface-variant whitespace-nowrap">${item.duration}</td>
+          <td class="py-space-md px-space-md whitespace-nowrap">${getStatusBadge(item.status)}</td>
+          <td class="py-space-md px-space-lg text-right whitespace-nowrap">
+            <button type="button" data-session-id="${item.id}" class="view-details-btn inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-lg text-primary hover:bg-primary/10 font-label-md text-label-md transition-colors">
+              <span>View Details</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      showingCount.textContent = `Showing ${filtered.length} of ${sessionsData.length} sessions`;
+    }
+
+    document.querySelectorAll('.session-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        activeTab = tab.getAttribute('data-tab');
+        document.querySelectorAll('.session-tab').forEach(t => {
+          t.setAttribute('aria-selected', 'false');
+          t.className = 'session-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all whitespace-nowrap';
+          const badge = t.querySelector('span');
+          if (badge) badge.className = 'ml-space-xs px-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm';
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.className = 'session-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap';
+        const activeBadge = tab.querySelector('span');
+        if (activeBadge) activeBadge.className = 'ml-space-xs px-space-xs rounded-full bg-on-primary/20 text-on-primary font-label-sm text-label-sm';
+        renderTable();
+      });
+    });
+
+    searchInput.addEventListener('input', renderTable);
+    skillFilter.addEventListener('change', renderTable);
+    durationFilter.addEventListener('change', renderTable);
+
+    // Modal logic
+    const modal = document.getElementById('sessionModal');
+    const closeModal = () => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('closeModalFooterBtn').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    tbody.addEventListener('click', (e) => {
+      const btn = e.target.closest('.view-details-btn');
+      if (!btn) return;
+      const id = btn.getAttribute('data-session-id');
+      const session = sessionsData.find(s => s.id === id);
+      if (!session) return;
+
+      document.getElementById('modalSessionId').textContent = session.id;
+      document.getElementById('modalTitle').textContent = session.title;
+      document.getElementById('modalSkill').textContent = session.skill;
+      document.getElementById('modalDateTime').textContent = session.dateTime;
+      document.getElementById('modalDuration').textContent = session.duration;
+      document.getElementById('modalNotes').textContent = session.notes;
+      document.getElementById('modalStatusBadge').outerHTML = getStatusBadge(session.status).replace('<span ', '<span id="modalStatusBadge" ');
+
+      document.getElementById('modalParticipants').innerHTML = `
+        <div class="flex items-center justify-between bg-surface-container-low rounded-lg p-space-sm">
+          <div class="flex items-center gap-space-sm">
+            <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md">${session.mentor.charAt(0)}</div>
+            <div class="flex flex-col">
+              <span class="font-label-lg text-label-lg text-on-surface">${session.mentor}</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Mentor</span>
+            </div>
+          </div>
+          <span class="px-space-sm py-space-xs rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">Host</span>
+        </div>
+        <div class="flex items-center justify-between bg-surface-container-low rounded-lg p-space-sm">
+          <div class="flex items-center gap-space-sm">
+            <div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-md text-label-md">${session.learner.charAt(0)}</div>
+            <div class="flex flex-col">
+              <span class="font-label-lg text-label-lg text-on-surface">${session.learner}</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Learner</span>
+            </div>
+          </div>
+          <span class="px-space-sm py-space-xs rounded-full bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">Attendee</span>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    });
+
+    renderTable();
+  })();
+</script></main></div></body></html>

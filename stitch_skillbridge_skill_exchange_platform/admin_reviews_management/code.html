@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm border-b border-outline-variant"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Navigation</span></div><nav class="flex-1 overflow-y-auto px-space-md py-space-md space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Overview</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="user-management" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span>User Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="skill-management" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>Skill Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="exchange-management" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>Exchange Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="session-management" href="#"><span class="material-symbols-outlined text-[20px]">event</span><span>Session Management</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="reviews-management" href="#"><span class="material-symbols-outlined text-[20px]">reviews</span><span>Reviews Management</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reports-and-moderation" href="#"><span class="material-symbols-outlined text-[20px]">gavel</span><span>Reports and Moderation</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="announcements" href="#"><span class="material-symbols-outlined text-[20px]">campaign</span><span>Announcements</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Admin Settings</span></a></nav></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest border-b border-outline-variant z-40 px-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span><span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Admin</span></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm bg-surface-container-low border border-outline-variant rounded-lg px-space-md py-space-xs w-64"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span><input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant focus:outline-none w-full" placeholder="Global search..." type="text"/></div><button aria-label="Notifications" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button aria-label="Admin profile" class="flex items-center gap-space-sm p-space-xs rounded-lg hover:bg-surface-container-low transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span></button></div></header><main class="relative pt-16 bg-surface w-full px-8"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Editorial Header & Asymmetric Bento KPI Strip -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end pt-space-lg pb-space-xl">
+<div class="lg:col-span-5 flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">06 / Trust &amp; Quality</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Live Moderation Queue</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Reviews Management</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+        Audit peer-to-peer session feedback, resolve community flags, and maintain high-trust learning standards across SkillBridge.
+      </p>
+</div>
+<!-- Bento KPI Cards -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-space-md">
+<!-- KPI 1: Total Reviews -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Total Reviews</span>
+<span class="material-symbols-outlined text-primary text-[20px]">rate_review</span>
+</div>
+<div class="flex items-end justify-between gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-surface">14,820</span>
+<svg aria-hidden="true" class="w-16 h-6 text-primary" fill="none" viewbox="0 0 64 24">
+<path d="M2 20L12 16L22 18L34 10L46 12L62 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<circle cx="62" cy="3" fill="currentColor" r="2.5"></circle>
+</svg>
+</div>
+<span class="font-label-sm text-label-sm text-primary">+12.4% vs last 30d</span>
+</div>
+<!-- KPI 2: Average Rating -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Avg. Rating</span>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface">4.86</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 5.0</span>
+</div>
+<!-- Mini Rating Distribution SVG -->
+<div class="flex items-center gap-1.5 w-full" title="5-star: 84%, 4-star: 11%, 3-star &amp; below: 5%">
+<div class="h-1.5 rounded-full bg-primary flex-[84]"></div>
+<div class="h-1.5 rounded-full bg-primary-fixed-dim flex-[11]"></div>
+<div class="h-1.5 rounded-full bg-tertiary-fixed-dim flex-[5]"></div>
+</div>
+</div>
+<!-- KPI 3: Reported / Flagged -->
+<div class="bg-error-container/60 rounded-xl p-space-md shadow-sm flex flex-col justify-between gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-error-container">Flagged Queue</span>
+<span class="material-symbols-outlined text-error text-[20px]">flag</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-error-container" id="kpi-flagged-count">3</span>
+<span class="font-label-sm text-label-sm text-on-error-container">needs action</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-error-container">Avg. resolution: 2.4h</span>
+</div>
+</div>
+</div>
+<!-- Tabs & Search/Filter Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mb-space-lg">
+<!-- Tabs -->
+<div class="inline-flex items-center bg-surface-container-low p-1 rounded-xl self-start">
+<button class="tab-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-surface-container-lowest text-on-surface shadow-sm transition-all" data-tab="all" type="button">
+<span>All Reviews</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm" id="badge-all-count">6</span>
+</button>
+<button class="tab-btn flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" data-tab="reported" type="button">
+<span>Reported Reviews</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm" id="badge-reported-count">3</span>
+</button>
+</div>
+<!-- Search & Filter Controls -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center gap-space-sm bg-surface-container-lowest rounded-xl px-space-md py-space-sm shadow-sm w-full sm:w-64">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">search</span>
+<input class="bg-transparent font-body-sm text-body-sm text-on-surface placeholder-on-surface-variant focus:outline-none w-full" id="review-search" placeholder="Search reviewer, skill, text..." type="text"/>
+</div>
+<select aria-label="Filter by rating" class="bg-surface-container-lowest rounded-xl px-space-md py-space-sm shadow-sm font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer" id="filter-rating">
+<option value="all">All Ratings</option>
+<option value="5">5 Stars</option>
+<option value="4">4 Stars</option>
+<option value="3">3 Stars &amp; Below</option>
+</select>
+<select aria-label="Filter by status" class="bg-surface-container-lowest rounded-xl px-space-md py-space-sm shadow-sm font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer" id="filter-status">
+<option value="all">All Statuses</option>
+<option value="Published">Published</option>
+<option value="Flagged">Flagged</option>
+</select>
+</div>
+</div>
+<!-- Data Table Container -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-md px-space-lg">Reviewer</th>
+<th class="py-space-md px-space-md">Recipient</th>
+<th class="py-space-md px-space-md">Rating</th>
+<th class="py-space-md px-space-md w-64">Review Excerpt</th>
+<th class="py-space-md px-space-md">Skill Exchanged</th>
+<th class="py-space-md px-space-md">Date</th>
+<th class="py-space-md px-space-md">Status</th>
+<th class="py-space-md px-space-lg text-right">Moderation Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="reviews-table-body">
+<!-- Row 1: Flagged -->
+<tr class="review-row hover:bg-surface-container-low/50 transition-colors" data-id="rev-101" data-rating="1" data-search="marcus vance elena rostova system design architecture" data-status="Flagged">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-9 h-9 rounded-full object-cover shrink-0" data-alt="Headshot portrait of Marcus Vance, a young male software engineer with glasses in a bright modern office, natural lighting, clean minimal SaaS aesthetic with subtle teal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJj4Aag8MsK5dz7uJ-liBgNeE8rffxdQPlLhbkzrhhtNeAo81Z-R44qjyTO47Lg0XH1n-yo_c8AiWWC8noMIy9a2MLTzJJAp7hoB-3vstnkj08p2nJ6VlmjB2ChOxE5F-U73ZSrl5trPdwx6yhkdOLAkK7CMUcrllZuvMFtOQ1F6Q1xiEGmDbLAC3M-cZGjhsnL5Tvu_fiIoaw_8PIv0kbAuVTgxc9nOmVucCqbE4"/>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Marcus Vance</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">@mvance</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-8 h-8 rounded-full object-cover shrink-0" data-alt="Headshot portrait of Elena Rostova, a confident female product architect smiling warmly in a sunlit studio, soft neutral background, editorial SaaS photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0_mzIRcIua2SCYgLBUvNa65oC5dgi7Emjuj1qGkHXE3DW-_9q1O0Y6Lf08Zb3lWCLAM9x3ou7vIzY1YcY6Dwj7EYNIiWPZiX3Xl7SrcIoW1NHYrIYrieaeP6heJosAiGD4_9veWVNKZGq7ORJDjVeuxAg13kIV2EJT7eSI3kK23Wwql3qwVqv5Geq66Ze0OrWijYWuKtS_XuXIr8BApKfeXDMyEQqq0YhxMjh1Q0"/>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Elena Rostova</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<div class="flex items-center gap-0.5 text-error" title="1 out of 5 stars">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+</td>
+<td class="py-space-md px-space-md max-w-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                "Session was cut short after 15 minutes and the mentor was unresponsive to follow-up questions. Completely..."
+              </p>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                System Design
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-body-sm text-body-sm text-on-surface-variant">
+              Oct 24, 2024
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                Flagged
+              </span>
+</td>
+<td class="py-space-md px-space-lg whitespace-nowrap text-right">
+<div class="inline-flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="openReviewModal('rev-101')" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="dismiss-btn p-1.5 rounded-lg text-primary hover:bg-primary-fixed/40 transition-colors" onclick="dismissFlag('rev-101')" title="Dismiss Flag" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container/50 transition-colors" onclick="removeReview('rev-101')" title="Hide / Remove Review" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Published -->
+<tr class="review-row hover:bg-surface-container-low/50 transition-colors" data-id="rev-102" data-rating="5" data-search="priya nair david kim figma design systems" data-status="Published">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-9 h-9 rounded-full object-cover shrink-0" data-alt="Headshot portrait of Priya Nair, a friendly South Asian female UX designer in a bright minimalist workspace, soft natural light, modern SaaS profile photo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXlQXkiAu2D2eUwaKIGUhwfuKPKHyArbvrOpU_GN1uHVznHm427zRFJ58Yleme6gxQgsvJ5qAX-hfIupAyFTkggaW9aPzbnZ9zV--WV6DzzanCPQvu6hAhQ0aBqbfURBXvJqYgl-l8K9mb7dVU8XkYRlQYbIiwbE5tuVcrNRR-Gasuy46M40nG3863tjbQ6dkidaYGBHtkO1G5kMhfk7Cj9ZcgWpdKp2HipRyZNcg"/>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Priya Nair</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">@priyanair</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<img class="w-8 h-8 rounded-full object-cover shrink-0" data-alt="Headshot portrait of David Kim, an East Asian male design systems lead wearing a casual blazer, clean studio lighting, approachable expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADM_pj49uswkCtwCaajxaDq7edaOZlrU80C-0Wl5xZuFWFbGV3oz2fjWR-Zh-hv0dyf6iGmc9TKlMEpsSuLACHkuYBXYWt70TeGEqhSH91xPmzsGYTR9vcWVt6YOxdz0ibwWMKqvHeCre0EXm6IZWj0hMP9v09HLZw7s1DdyMn2JrpYB0G1H9JJFQw6wPNPSsdqheNrFhUtg_mpy5jLw6m0rKSz2S30MNXe4uHjzo"/>
+<span class="font-body-sm text-body-sm text-on-surface truncate">David Kim</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<div class="flex items-center gap-0.5 text-primary" title="5 out of 5 stars">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</td>
+<td class="py-space-md px-space-md max-w-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                "David walked me through token architecture in Figma with incredible clarity. Best peer session I've had."
+              </p>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                Design Systems
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-body-sm text-body-sm text-on-surface-variant">
+              Oct 23, 2024
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Published
+              </span>
+</td>
+<td class="py-space-md px-space-lg whitespace-nowrap text-right">
+<div class="inline-flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="openReviewModal('rev-102')" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container/50 transition-colors" onclick="removeReview('rev-102')" title="Hide / Remove Review" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Flagged -->
+<tr class="review-row hover:bg-surface-container-low/50 transition-colors" data-id="rev-103" data-rating="2" data-search="lucas meyer sofia alvarez spanish conversation" data-status="Flagged">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-label-md text-label-md text-on-surface shrink-0">LM</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Lucas Meyer</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">@lmeyer</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center font-label-sm text-label-sm text-on-tertiary-fixed shrink-0">SA</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Sofia Alvarez</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<div class="flex items-center gap-0.5 text-tertiary" title="2 out of 5 stars">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+</td>
+<td class="py-space-md px-space-md max-w-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                "Contains promotional links to an external tutoring site. Please check if this violates community guidelines."
+              </p>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                Spanish Fluency
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-body-sm text-body-sm text-on-surface-variant">
+              Oct 22, 2024
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                Flagged
+              </span>
+</td>
+<td class="py-space-md px-space-lg whitespace-nowrap text-right">
+<div class="inline-flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="openReviewModal('rev-103')" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="dismiss-btn p-1.5 rounded-lg text-primary hover:bg-primary-fixed/40 transition-colors" onclick="dismissFlag('rev-103')" title="Dismiss Flag" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container/50 transition-colors" onclick="removeReview('rev-103')" title="Hide / Remove Review" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Published -->
+<tr class="review-row hover:bg-surface-container-low/50 transition-colors" data-id="rev-104" data-rating="5" data-search="hannah chen omar farooq python data science" data-status="Published">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center font-label-md text-label-md text-on-primary-fixed shrink-0">HC</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Hannah Chen</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">@hchen</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center font-label-sm text-label-sm text-on-surface shrink-0">OF</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Omar Farooq</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<div class="flex items-center gap-0.5 text-primary" title="5 out of 5 stars">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</td>
+<td class="py-space-md px-space-md max-w-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                "Omar's pandas optimization tricks saved me hours on my analytics pipeline. Highly recommended!"
+              </p>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                Python &amp; Data
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-body-sm text-body-sm text-on-surface-variant">
+              Oct 21, 2024
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Published
+              </span>
+</td>
+<td class="py-space-md px-space-lg whitespace-nowrap text-right">
+<div class="inline-flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="openReviewModal('rev-104')" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container/50 transition-colors" onclick="removeReview('rev-104')" title="Hide / Remove Review" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Flagged -->
+<tr class="review-row hover:bg-surface-container-low/50 transition-colors" data-id="rev-105" data-rating="3" data-search="devon brooks claire dupont product strategy" data-status="Flagged">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-label-md text-label-md text-on-surface shrink-0">DB</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Devon Brooks</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">@dbrooks</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center font-label-sm text-label-sm text-on-secondary-container shrink-0">CD</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Claire Dupont</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<div class="flex items-center gap-0.5 text-tertiary" title="3 out of 5 stars">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+</td>
+<td class="py-space-md px-space-md max-w-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                "Good frameworks, though the tone felt a bit dismissive when I asked about B2B pricing models."
+              </p>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                Product Strategy
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-body-sm text-body-sm text-on-surface-variant">
+              Oct 20, 2024
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                Flagged
+              </span>
+</td>
+<td class="py-space-md px-space-lg whitespace-nowrap text-right">
+<div class="inline-flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="openReviewModal('rev-105')" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="dismiss-btn p-1.5 rounded-lg text-primary hover:bg-primary-fixed/40 transition-colors" onclick="dismissFlag('rev-105')" title="Dismiss Flag" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container/50 transition-colors" onclick="removeReview('rev-105')" title="Hide / Remove Review" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Published -->
+<tr class="review-row hover:bg-surface-container-low/50 transition-colors" data-id="rev-106" data-rating="4" data-search="noah patel maya lin react typescript" data-status="Published">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-label-md text-label-md text-on-surface shrink-0">NP</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate">Noah Patel</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate">@npatel</p>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center font-label-sm text-label-sm text-on-primary-fixed shrink-0">ML</div>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Maya Lin</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<div class="flex items-center gap-0.5 text-primary" title="4 out of 5 stars">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px] text-outline-variant">star</span>
+</div>
+</td>
+<td class="py-space-md px-space-md max-w-xs">
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                "Great code review on my TypeScript generics. Would love a follow-up session on testing patterns."
+              </p>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+                React &amp; TypeScript
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-body-sm text-body-sm text-on-surface-variant">
+              Oct 19, 2024
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Published
+              </span>
+</td>
+<td class="py-space-md px-space-lg whitespace-nowrap text-right">
+<div class="inline-flex items-center justify-end gap-space-xs">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="openReviewModal('rev-106')" title="View Details" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="p-1.5 rounded-lg text-error hover:bg-error-container/50 transition-colors" onclick="removeReview('rev-106')" title="Hide / Remove Review" type="button">
+<span class="material-symbols-outlined text-[18px]">delete_outline</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Empty State -->
+<div class="hidden py-space-xl px-space-lg text-center flex-col items-center justify-center gap-space-sm" id="empty-state">
+<span class="material-symbols-outlined text-on-surface-variant text-[36px]">inbox</span>
+<p class="font-title-md text-title-md text-on-surface">No reviews match your filters</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Try adjusting your search query or switching tabs.</p>
+</div>
+</div>
+<!-- Review Details Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/40 backdrop-blur-sm p-space-md" id="review-modal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl max-w-lg w-full p-space-lg flex flex-col gap-space-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm mb-space-xs" id="modal-status-badge">Flagged</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Review Details</h2>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" onclick="closeReviewModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Reviewer → Recipient</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="modal-date">Oct 24, 2024</span>
+</div>
+<p class="font-title-md text-title-md text-on-surface" id="modal-participants">Marcus Vance → Elena Rostova</p>
+<p class="font-label-sm text-label-sm text-primary" id="modal-skill">Skill: System Design</p>
+</div>
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-on-surface-variant">Full Review</span>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed" id="modal-body">
+          "Session was cut short after 15 minutes and the mentor was unresponsive to follow-up questions."
+        </p>
+</div>
+<div class="flex items-center justify-end gap-space-sm pt-space-sm">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-label-lg text-label-lg hover:bg-surface-container transition-colors" onclick="closeReviewModal()" type="button">
+          Close
+        </button>
+<button class="px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-colors" id="modal-dismiss-btn" type="button">
+          Dismiss Flag
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-space-sm bg-inverse-surface text-inverse-on-surface px-space-md py-space-sm rounded-xl shadow-xl font-label-md text-label-md" id="toast">
+<span class="material-symbols-outlined text-inverse-primary text-[18px]">check_circle</span>
+<span id="toast-message">Action completed</span>
+</div>
+</div>
+<script>
+  (function() {
+    let currentTab = 'all';
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const searchInput = document.getElementById('review-search');
+    const ratingFilter = document.getElementById('filter-rating');
+    const statusFilter = document.getElementById('filter-status');
+    const emptyState = document.getElementById('empty-state');
+
+    function updateCounts() {
+      const rows = Array.from(document.querySelectorAll('.review-row'));
+      const total = rows.length;
+      const flagged = rows.filter(r => r.dataset.status === 'Flagged').length;
+      document.getElementById('badge-all-count').textContent = total;
+      document.getElementById('badge-reported-count').textContent = flagged;
+      document.getElementById('kpi-flagged-count').textContent = flagged;
+    }
+
+    function applyFilters() {
+      const query = searchInput.value.toLowerCase().trim();
+      const ratingVal = ratingFilter.value;
+      const statusVal = statusFilter.value;
+      const rows = document.querySelectorAll('.review-row');
+      let visibleCount = 0;
+
+      rows.forEach(row => {
+        const rowStatus = row.dataset.status;
+        const rowRating = parseInt(row.dataset.rating, 10);
+        const rowSearch = (row.dataset.search || '') + ' ' + row.innerText.toLowerCase();
+
+        const matchesTab = currentTab === 'all' || (currentTab === 'reported' && rowStatus === 'Flagged');
+        const matchesSearch = !query || rowSearch.includes(query);
+        const matchesStatus = statusVal === 'all' || rowStatus === statusVal;
+        let matchesRating = true;
+        if (ratingVal === '5') matchesRating = rowRating === 5;
+        else if (ratingVal === '4') matchesRating = rowRating === 4;
+        else if (ratingVal === '3') matchesRating = rowRating <= 3;
+
+        if (matchesTab && matchesSearch && matchesStatus && matchesRating) {
+          row.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+      } else {
+        emptyState.classList.add('hidden');
+        emptyState.classList.remove('flex');
+      }
+    }
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentTab = btn.dataset.tab;
+        tabButtons.forEach(b => {
+          b.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+          b.classList.add('text-on-surface-variant');
+        });
+        btn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm');
+        btn.classList.remove('text-on-surface-variant');
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+    ratingFilter.addEventListener('change', applyFilters);
+    statusFilter.addEventListener('change', applyFilters);
+
+    window.showToast = function(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    };
+
+    window.dismissFlag = function(id) {
+      const row = document.querySelector(`.review-row[data-id="${id}"]`);
+      if (!row) return;
+      row.dataset.status = 'Published';
+      const badge = row.querySelector('.status-badge');
+      badge.className = 'status-badge inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm';
+      badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Published';
+      const dismissBtn = row.querySelector('.dismiss-btn');
+      if (dismissBtn) dismissBtn.remove();
+      updateCounts();
+      applyFilters();
+      showToast('Flag dismissed. Review is now Published.');
+    };
+
+    window.removeReview = function(id) {
+      const row = document.querySelector(`.review-row[data-id="${id}"]`);
+      if (!row) return;
+      row.remove();
+      updateCounts();
+      applyFilters();
+      showToast('Review hidden and removed from public view.');
+    };
+
+    window.openReviewModal = function(id) {
+      const row = document.querySelector(`.review-row[data-id="${id}"]`);
+      if (!row) return;
+      const modal = document.getElementById('review-modal');
+      const status = row.dataset.status;
+      const badge = document.getElementById('modal-status-badge');
+      badge.textContent = status;
+      badge.className = status === 'Flagged'
+        ? 'inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm mb-space-xs'
+        : 'inline-flex items-center gap-1 px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm mb-space-xs';
+
+      const reviewer = row.querySelector('td:nth-child(1) p').textContent.trim();
+      const recipient = row.querySelector('td:nth-child(2) span').textContent.trim();
+      const excerpt = row.querySelector('td:nth-child(4) p').textContent.trim();
+      const skill = row.querySelector('td:nth-child(5) span').textContent.trim();
+      const date = row.querySelector('td:nth-child(6)').textContent.trim();
+
+      document.getElementById('modal-participants').textContent = `${reviewer} → ${recipient}`;
+      document.getElementById('modal-skill').textContent = `Skill: ${skill}`;
+      document.getElementById('modal-date').textContent = date;
+      document.getElementById('modal-body').textContent = excerpt;
+
+      const dismissBtn = document.getElementById('modal-dismiss-btn');
+      if (status === 'Flagged') {
+        dismissBtn.classList.remove('hidden');
+        dismissBtn.onclick = () => {
+          dismissFlag(id);
+          closeReviewModal();
+        };
+      } else {
+        dismissBtn.classList.add('hidden');
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeReviewModal = function() {
+      const modal = document.getElementById('review-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+  })();
+</script></main></div></body></html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>SkillBridge</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0" id="sidebar"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span></a><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><nav class="flex-1 overflow-y-auto px-space-md py-space-lg space-y-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Main Menu</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="discover-people" href="#"><span class="material-symbols-outlined text-[20px]">explore</span><span>Discover People</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-skills" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>My Skills</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>My Exchanges</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="learning-sessions" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Learning Sessions</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span><span>Messages</span></span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">3</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span>Notifications</span></span><span class="px-space-xs py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">5</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Community</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews-and-reputation" href="#"><span class="material-symbols-outlined text-[20px]">star_outline</span><span>Reviews &amp; Reputation</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Community</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[20px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-support" href="#"><span class="material-symbols-outlined text-[20px]">help_outline</span><span>Help &amp; Support</span></a></div></div></nav></aside><div class="lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1"><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><div class="lg:hidden flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/></div><div class="relative w-full max-w-md hidden sm:block"><span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search skills, peers, or sessions..." type="search"/></div></div><div class="flex items-center gap-space-sm"><a aria-label="Messages" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span></a><a aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></a><a aria-label="Settings" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span></a><div class="relative group"><button class="flex items-center gap-space-sm p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant hidden sm:inline">expand_more</span></button><div class="hidden group-hover:block absolute right-0 mt-1 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_10px_25px_rgba(23,43,42,0.1)] py-space-xs z-50"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[18px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a><div class="my-space-xs border-t border-outline-variant"></div><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-error hover:bg-error-container hover:text-on-error-container" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Logout</span></a></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-lg"><div class="flex flex-col w-full">
+<div class="max-w-7xl w-full mx-auto py-space-xl space-y-space-xl">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary mb-space-xs block">Trust &amp; Credibility</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Reviews &amp; Reputation</h1>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-space-sm rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md text-on-surface">Top 5% Mentor Status</span>
+<span class="text-on-surface-variant">•</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Updated Today</span>
+</div>
+</div>
+<!-- Bento Overview Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Average Rating Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute -right-6 -top-6 w-24 h-24 rounded-full bg-primary/5 group-hover:scale-110 transition-transform"></div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant">Average Rating</span>
+<span class="material-symbols-outlined text-primary text-[22px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-display-lg text-display-lg text-on-surface">4.9</span>
+<span class="font-title-md text-title-md text-on-surface-variant">/ 5.0</span>
+</div>
+<div class="mt-space-md flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant ml-space-xs">Excellent</span>
+</div>
+</div>
+<!-- Total Reviews Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant">Total Reviews</span>
+<span class="material-symbols-outlined text-secondary text-[22px]">forum</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-display-lg text-display-lg text-on-surface">42</span>
+<span class="font-label-md text-label-md text-primary bg-primary/10 px-space-sm py-0.5 rounded-full">+6 this month</span>
+</div>
+<div class="mt-space-md flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">38 Received • 4 Given</span>
+<svg class="w-16 h-6 text-primary" fill="none" viewbox="0 0 64 24">
+<path d="M2 20L14 14L26 17L38 8L50 11L62 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Completed Exchanges Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-md text-label-md text-on-surface-variant">Completed Exchanges</span>
+<span class="material-symbols-outlined text-primary text-[22px]">swap_horiz</span>
+</div>
+<div class="flex items-baseline gap-space-sm">
+<span class="font-display-lg text-display-lg text-on-surface">46</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">sessions</span>
+</div>
+<div class="mt-space-md">
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 92%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-space-xs block">98% completion rate</span>
+</div>
+</div>
+<!-- Reputation Summary Card -->
+<div class="bg-primary text-on-primary rounded-xl p-space-lg shadow-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-32 h-32 rounded-full bg-on-primary/10"></div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-on-primary/80">Reputation Summary</span>
+<span class="material-symbols-outlined text-on-primary text-[22px]">workspace_premium</span>
+</div>
+<div>
+<span class="font-headline-sm text-headline-sm block">Trusted Mentor</span>
+<p class="font-body-sm text-body-sm text-on-primary/80 mt-space-xs">Recognized for clarity, patience, and high-impact Figma &amp; React sessions.</p>
+</div>
+<div class="mt-space-md flex items-center gap-space-sm">
+<span class="px-space-sm py-0.5 rounded-full bg-on-primary/20 font-label-sm text-label-sm">100% Punctual</span>
+<span class="px-space-sm py-0.5 rounded-full bg-on-primary/20 font-label-sm text-label-sm">4.9 Clarity</span>
+</div>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="flex items-center gap-space-sm overflow-x-auto pb-space-xs" id="review-tabs">
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container transition-colors whitespace-nowrap" data-tab="my-ratings" type="button">My Ratings</button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-tab="reviews-received" type="button">Reviews Received (38)</button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-tab="reviews-given" type="button">Reviews Given (4)</button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap flex items-center gap-space-xs" data-tab="pending-reviews" type="button">
+<span>Pending Reviews</span>
+<span class="px-1.5 py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">1</span>
+</button>
+<button class="tab-btn px-space-md py-space-sm rounded-full font-label-lg text-label-lg bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors whitespace-nowrap" data-tab="exchange-history" type="button">Exchange History</button>
+</div>
+<!-- Main Content Asymmetric Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Reviews List & Rating Breakdown (7 cols) -->
+<div class="lg:col-span-7 space-y-space-lg">
+<!-- Rating Breakdown Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-title-md text-title-md text-on-surface">Rating Breakdown</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Based on 38 peer reviews</span>
+</div>
+<div class="space-y-space-sm">
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-on-surface w-12">5 stars</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 88%"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-8 text-right">33</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-on-surface w-12">4 stars</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary/70 rounded-full" style="width: 10%"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-8 text-right">4</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-on-surface w-12">3 stars</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary/40 rounded-full" style="width: 2%"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-8 text-right">1</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="font-label-md text-label-md text-on-surface w-12">2 stars</span>
+<div class="flex-1 h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary/20 rounded-full" style="width: 0%"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant w-8 text-right">0</span>
+</div>
+</div>
+</div>
+<!-- Review Cards Stack -->
+<div class="space-y-space-md">
+<!-- Review Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a friendly young woman with glasses smiling in a bright modern studio, soft natural lighting, teal and neutral tones, professional headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc7KQqHnouIDecEVbiUDD6BYUG0IBz1jcnh4Q5Uce8hRQSxVRn4KWPguxhhlXzcumwHCyK_Jo-5rrSHZXlmR5jWktvQgv3s4EBagE6gtTO9cXyvlem_H_FfWIqAfEmUrmTpbzq_4ZjwIFDRHB0nLVFHhiiq3QxxN2dZKFjo77rQVAI9RtG2OJHh2sa0PRUrDCa4AEnFihRM-_VKcgON5zGIIV7sDtowFcFjsCUaSs"/>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Elena Rostova</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Product Designer • Oct 18, 2024</p>
+</div>
+</div>
+<div class="flex items-center gap-1 text-primary bg-primary/10 px-space-sm py-space-xs rounded-full self-start sm:self-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md ml-1">5.0</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+              "Incredible session on Figma Auto-Layout and Design Tokens. They broke down complex component architecture into super clear, actionable steps. I immediately applied what I learned to our team's design system!"
+            </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">Exchanged: Figma Systems</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">For: User Research</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">60 min session</span>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a male software engineer in his thirties wearing a casual knit sweater, warm office background, natural daylight, approachable expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzCYdxHylo98lOF0tG3GQrqgRU9nNDfpqofxiGsk9_-4KH-x__QjVSOxk1OV2b0kUL3EGDH1xeiaz4wtU7MYZqFclqlmEQv5CS3b43CCCeexCJHkQXt4cEedZlL0lEQWSp1CvP3tu5DlE7vtoW476bi4yqjjxhUbCBpkDC7qUKhSacHjV6IEEwmx_Qv1Dc6K65GKGVF4aHcjWe9bjhv8l-25bRxDfI1aRCFxVaUJc"/>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Marcus Vance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Frontend Engineer • Oct 12, 2024</p>
+</div>
+</div>
+<div class="flex items-center gap-1 text-primary bg-primary/10 px-space-sm py-space-xs rounded-full self-start sm:self-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md ml-1">5.0</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+              "Super punctual and well-prepared. We paired on React Server Components and state management patterns. Best peer-to-peer exchange I've had on SkillBridge so far."
+            </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">Exchanged: React &amp; TypeScript</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">For: GraphQL</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">45 min session</span>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-md">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a creative director woman with curly hair in a minimalist sunlit workspace, soft teal accent lighting, confident smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaQV8MDlmt3eZe2aCr-Hmpk3sD3Furr38O3W_3EbaBooanuA-W5RaM6OBgTDTAl46a9zb4Cp4j4FTZ95ITkviqzoREbEZErkQzbyFIwxXo82GS7QqjimTXyzqicqXrjQDVhCq8yXUfz3NaT6rCEkFWopSwcoNR3eriJ1iZoFaMBMRhBU6lQt0IiOpBfVKVN5rj-mb9_I2qCTiFw6S1QK7fmos0APrm3DlXzenjFW4"/>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Sora Takahashi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">UX Writer • Oct 04, 2024</p>
+</div>
+</div>
+<div class="flex items-center gap-1 text-primary bg-primary/10 px-space-sm py-space-xs rounded-full self-start sm:self-center">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="font-label-md text-label-md ml-1">4.0</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-space-md">
+              "Great portfolio critique! Gave honest, constructive feedback on my case study storytelling and helped me tighten the problem-solution narrative."
+            </p>
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-space-sm py-space-xs rounded-full bg-primary/10 text-primary font-label-sm text-label-sm">Exchanged: Portfolio Review</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">For: Microcopy</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">60 min session</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Submit Review Form Card (5 cols) -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-md sticky top-24">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary block">Pending Review</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Submit Review</h2>
+</div>
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Completed Oct 22</span>
+</div>
+<!-- Exchange Context Banner -->
+<div class="bg-surface-container-low rounded-lg p-space-md mb-space-lg flex items-center gap-space-md">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a smiling male data scientist in a modern bright office, clean minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyZBbgoGk5AH7a4cX0coTMnGFqvZHakdL596dETCxvEodGx-bDUoCog8vxusS1145wv0FGBxmUk8GNQBMw-rPWbcwysrnyijHUlAsLU3V_GlsjiWReR8Cm_BqjS01_NsijKZoRH9YJphbWaVTux77IzvToxBhTAs4GHGX6EW7khna_ApQWNhdild8ev6YJPM_YTzXjh7Yw0_YLNAJGNfv3mFb9Geji3DAUAomcbHk"/>
+<div class="min-w-0 flex-1">
+<p class="font-title-md text-title-md text-on-surface truncate">David Chen</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Python Data Viz ↔ UI Prototyping</p>
+</div>
+</div>
+<form class="space-y-space-md" id="submit-review-form">
+<!-- Overall Rating -->
+<div>
+<label class="font-label-lg text-label-lg text-on-surface block mb-space-xs">Overall Rating</label>
+<div class="flex items-center gap-space-xs" id="overall-stars">
+<button class="star-btn text-primary hover:scale-110 transition-transform" data-value="1" type="button"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button class="star-btn text-primary hover:scale-110 transition-transform" data-value="2" type="button"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button class="star-btn text-primary hover:scale-110 transition-transform" data-value="3" type="button"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button class="star-btn text-primary hover:scale-110 transition-transform" data-value="4" type="button"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<button class="star-btn text-primary hover:scale-110 transition-transform" data-value="5" type="button"><span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+<span class="font-label-md text-label-md text-on-surface-variant ml-space-sm" id="overall-rating-text">5.0 / 5.0</span>
+</div>
+</div>
+<!-- Sub-ratings -->
+<div class="grid grid-cols-1 gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg">
+<span class="font-label-md text-label-md text-on-surface">Teaching Quality</span>
+<select class="bg-transparent font-label-md text-label-md text-primary focus:outline-none cursor-pointer">
+<option value="5">5 - Exceptional</option>
+<option value="4">4 - Very Good</option>
+<option value="3">3 - Good</option>
+<option value="2">2 - Fair</option>
+<option value="1">1 - Needs Work</option>
+</select>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg">
+<span class="font-label-md text-label-md text-on-surface">Communication</span>
+<select class="bg-transparent font-label-md text-label-md text-primary focus:outline-none cursor-pointer">
+<option value="5">5 - Crystal Clear</option>
+<option value="4">4 - Very Good</option>
+<option value="3">3 - Good</option>
+<option value="2">2 - Fair</option>
+<option value="1">1 - Needs Work</option>
+</select>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg">
+<span class="font-label-md text-label-md text-on-surface">Punctuality</span>
+<select class="bg-transparent font-label-md text-label-md text-primary focus:outline-none cursor-pointer">
+<option value="5">5 - On Time</option>
+<option value="4">4 - Slightly Late</option>
+<option value="3">3 - Late</option>
+<option value="2">2 - Very Late</option>
+<option value="1">1 - Missed</option>
+</select>
+</div>
+</div>
+<!-- Written Feedback -->
+<div>
+<label class="font-label-lg text-label-lg text-on-surface block mb-space-xs" for="written-feedback">Written Feedback</label>
+<textarea class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container transition-colors resize-none" id="written-feedback" placeholder="Share what you learned, how the session went, and what made this exchange valuable..." rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-space-sm px-space-lg rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors flex items-center justify-center gap-space-sm shadow-sm" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Submit Review</span>
+</button>
+</form>
+<!-- Success Toast (Hidden by default) -->
+<div class="hidden mt-space-md p-space-md rounded-lg bg-primary/10 text-primary font-label-md text-label-md flex items-center gap-space-sm" id="review-success">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Thank you! Your review has been published.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('bg-primary-container', 'text-on-primary-container');
+        b.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+      });
+      btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+      btn.classList.add('bg-primary-container', 'text-on-primary-container');
+    });
+  });
+
+  const starBtns = document.querySelectorAll('#overall-stars .star-btn');
+  const ratingText = document.getElementById('overall-rating-text');
+  starBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const val = parseInt(btn.dataset.value);
+      starBtns.forEach(b => {
+        const icon = b.querySelector('span');
+        if (parseInt(b.dataset.value) <= val) {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          b.classList.add('text-primary');
+          b.classList.remove('text-outline-variant');
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 0";
+          b.classList.remove('text-primary');
+          b.classList.add('text-outline-variant');
+        }
+      });
+      ratingText.textContent = val.toFixed(1) + ' / 5.0';
+    });
+  });
+
+  document.getElementById('submit-review-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    document.getElementById('review-success').classList.remove('hidden');
+    e.target.reset();
+  });
+</script></main></div></body></html>

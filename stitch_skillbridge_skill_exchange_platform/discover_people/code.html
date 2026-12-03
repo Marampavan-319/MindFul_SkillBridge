@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>SkillBridge</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0" id="sidebar"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span></a><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><nav class="flex-1 overflow-y-auto px-space-md py-space-lg space-y-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Main Menu</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="discover-people" href="#"><span class="material-symbols-outlined text-[20px]">explore</span><span>Discover People</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-skills" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>My Skills</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>My Exchanges</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="learning-sessions" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Learning Sessions</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span><span>Messages</span></span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">3</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span>Notifications</span></span><span class="px-space-xs py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">5</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Community</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews-and-reputation" href="#"><span class="material-symbols-outlined text-[20px]">star_outline</span><span>Reviews &amp; Reputation</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Community</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[20px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-support" href="#"><span class="material-symbols-outlined text-[20px]">help_outline</span><span>Help &amp; Support</span></a></div></div></nav></aside><div class="lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1"><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><div class="lg:hidden flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/></div><div class="relative w-full max-w-md hidden sm:block"><span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search skills, peers, or sessions..." type="search"/></div></div><div class="flex items-center gap-space-sm"><a aria-label="Messages" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span></a><a aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></a><a aria-label="Settings" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span></a><div class="relative group"><button class="flex items-center gap-space-sm p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant hidden sm:inline">expand_more</span></button><div class="hidden group-hover:block absolute right-0 mt-1 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_10px_25px_rgba(23,43,42,0.1)] py-space-xs z-50"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[18px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a><div class="my-space-xs border-t border-outline-variant"></div><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-error hover:bg-error-container hover:text-on-error-container" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Logout</span></a></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-lg"><div class="flex flex-col w-full">
+<!-- Editorial Header & Search Band -->
+<section class="relative py-space-xl">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg">
+<div class="max-w-2xl">
+<div class="flex items-center gap-space-sm mb-space-sm">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase tracking-wider">01 / Peer Discovery</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">142 active mentors online</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">Discover Your Next Learning Partner.</h1>
+<p class="mt-space-sm font-body-lg text-body-lg text-on-surface-variant">Connect with verified peers for reciprocal 1-on-1 skill exchanges. Teach what you know, learn what you need.</p>
+</div>
+<!-- Quick Match Insight Pill -->
+<div class="flex items-center gap-space-md bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="relative w-12 h-12 flex items-center justify-center">
+<svg class="w-12 h-12 -rotate-90 text-primary" viewbox="0 0 48 48">
+<circle cx="24" cy="24" fill="none" r="20" stroke="currentColor" stroke-opacity="0.15" stroke-width="4"></circle>
+<circle cx="24" cy="24" fill="none" r="20" stroke="currentColor" stroke-dasharray="125.6" stroke-dashoffset="15" stroke-linecap="round" stroke-width="4"></circle>
+</svg>
+<span class="absolute font-label-md text-label-md text-primary">88%</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Your Profile Match Rate</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">3 new complementary peers today</p>
+</div>
+</div>
+</div>
+<!-- Search & Discovery Tabs Bar -->
+<div class="mt-space-xl flex flex-col lg:flex-row lg:items-center justify-between gap-space-md bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<!-- Search Input -->
+<div class="relative flex-1 max-w-xl">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full pl-11 pr-space-md py-2.5 bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest focus:shadow-sm transition-all" id="peerSearchInput" placeholder="Search by name, skill (e.g., Figma, Python), or interest..." type="search"/>
+</div>
+<!-- Discovery Tabs -->
+<div class="flex flex-wrap items-center gap-space-xs bg-surface-container-low p-1 rounded-lg" role="tablist">
+<button class="discovery-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg bg-primary text-on-primary shadow-sm transition-all" data-tab="explore" type="button">Explore People</button>
+<button class="discovery-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" data-tab="recommended" type="button">Recommended For You</button>
+<button class="discovery-tab px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" data-tab="top-matches" type="button">Top Matches</button>
+</div>
+</div>
+</section>
+<!-- Main Content Grid: Left Filter Panel + Right People Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg pb-space-xl">
+<!-- Left Filter Panel -->
+<aside class="lg:col-span-3 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-primary">tune</span>
+<h2 class="font-title-md text-title-md text-on-surface">Filters</h2>
+</div>
+<button class="font-label-md text-label-md text-primary hover:underline" id="resetFiltersBtn" type="button">Reset all</button>
+</div>
+<!-- Skill Category -->
+<div class="flex flex-col gap-space-sm">
+<p class="font-label-md text-label-md text-on-surface">Skill Category</p>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm cursor-pointer py-1">
+<input checked="" class="filter-checkbox w-4 h-4 accent-primary rounded" type="checkbox" value="Design"/>
+<span class="font-body-md text-body-md text-on-surface-variant">Product &amp; UI/UX Design</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer py-1">
+<input checked="" class="filter-checkbox w-4 h-4 accent-primary rounded" type="checkbox" value="Engineering"/>
+<span class="font-body-md text-body-md text-on-surface-variant">Software Engineering</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer py-1">
+<input class="filter-checkbox w-4 h-4 accent-primary rounded" type="checkbox" value="Data"/>
+<span class="font-body-md text-body-md text-on-surface-variant">Data Science &amp; AI</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer py-1">
+<input class="filter-checkbox w-4 h-4 accent-primary rounded" type="checkbox" value="Languages"/>
+<span class="font-body-md text-body-md text-on-surface-variant">Languages &amp; Writing</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer py-1">
+<input class="filter-checkbox w-4 h-4 accent-primary rounded" type="checkbox" value="Marketing"/>
+<span class="font-body-md text-body-md text-on-surface-variant">Growth &amp; Marketing</span>
+</label>
+</div>
+</div>
+<!-- Skills Offered & Wanted -->
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md text-on-surface">Skills Offered</label>
+<input class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container" placeholder="e.g. Figma, React, Spanish" type="text"/>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md text-on-surface">Skills Wanted</label>
+<input class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container" placeholder="e.g. Python, Public Speaking" type="text"/>
+</div>
+<!-- Proficiency Level -->
+<div class="flex flex-col gap-space-sm">
+<p class="font-label-md text-label-md text-on-surface">Proficiency Level</p>
+<div class="flex flex-wrap gap-space-xs">
+<button class="prof-chip px-space-sm py-space-xs rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm" type="button">All</button>
+<button class="prof-chip px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm" type="button">Intermediate</button>
+<button class="prof-chip px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm" type="button">Advanced</button>
+<button class="prof-chip px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm" type="button">Expert</button>
+</div>
+</div>
+<!-- Availability -->
+<div class="flex flex-col gap-space-sm">
+<p class="font-label-md text-label-md text-on-surface">Availability</p>
+<select class="w-full px-space-md py-space-sm bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>Anytime</option>
+<option>Available Today</option>
+<option>Weekdays (Evenings)</option>
+<option>Weekends</option>
+</select>
+</div>
+<!-- Preferred Learning Method -->
+<div class="flex flex-col gap-space-sm">
+<p class="font-label-md text-label-md text-on-surface">Preferred Learning Method</p>
+<div class="flex flex-col gap-space-xs">
+<label class="flex items-center gap-space-sm cursor-pointer py-0.5">
+<input checked="" class="w-4 h-4 accent-primary" name="method" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">1-on-1 Video Session</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer py-0.5">
+<input class="w-4 h-4 accent-primary" name="method" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pair Programming / Live</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer py-0.5">
+<input class="w-4 h-4 accent-primary" name="method" type="radio"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Async Critique &amp; Chat</span>
+</label>
+</div>
+</div>
+<!-- Rating & Location -->
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="flex flex-col gap-space-xs">
+<p class="font-label-md text-label-md text-on-surface">Min Rating</p>
+<select class="w-full px-space-sm py-space-sm bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>4.5+ Stars</option>
+<option>4.0+ Stars</option>
+<option>Any Rating</option>
+</select>
+</div>
+<div class="flex flex-col gap-space-xs">
+<p class="font-label-md text-label-md text-on-surface">Format</p>
+<select class="w-full px-space-sm py-space-sm bg-surface-container-low rounded-lg font-body-sm text-body-sm text-on-surface focus:outline-none">
+<option>Online Only</option>
+<option>Hybrid</option>
+<option>In-Person</option>
+</select>
+</div>
+</div>
+</div>
+</aside>
+<!-- Right People Grid Area -->
+<div class="lg:col-span-9 flex flex-col gap-space-lg">
+<!-- Results Count & Sorting Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<p class="font-body-md text-body-md text-on-surface-variant">Showing <span class="font-label-lg text-label-lg text-on-surface" id="visibleCount">6</span> of 48 learning partners</p>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-md text-label-md text-on-surface-variant">Sort by:</span>
+<select class="px-space-md py-space-sm bg-surface-container-lowest rounded-lg shadow-sm font-label-md text-label-md text-on-surface focus:outline-none" id="sortSelect">
+<option value="match">Best Match</option>
+<option value="rating">Highest Rated</option>
+<option value="active">Recently Active</option>
+<option value="new">New Members</option>
+</select>
+</div>
+</div>
+<!-- People Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg" id="peopleGrid">
+<!-- Card 1 -->
+<article class="peer-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md" data-match="98" data-name="Elena Rostova" data-rating="4.9" data-skills="Figma Design Systems Prototyping Python" data-tab="recommended top-matches explore">
+<div>
+<!-- Top Row: Avatar, Name, Compatibility Badge -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<img class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Editorial portrait of a smiling woman in her early 30s with dark hair in a modern sunlit design studio, wearing a sage green knit sweater, soft natural window lighting, clean minimalist background with subtle teal and warm slate tones, shallow depth of field, high-trust SaaS profile photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy64CXhf9kjQ9o-t1uizPUMVIeoENu1W92VV_gLkTEosm4AXiDqpdLsOjfk5yY0Tkm-veLK0HykLTMTaCw4z3hhkEyKDOes4AjQm8bOwbwNhhKLcDM3R1LgQ0d7KTerPkHY8MLkfAZ3pCK9VbdWrB3uE8B6jOyUD6Z6Lj5o6m_9540J_w5dLR4Ea4IWWmglpi3ocgSa1TGztYPvmd9OsGn_fGYGXywvOyWdnWnuYM"/>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Elena Rostova</h3>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Senior Product Designer • Berlin (Online)</p>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-primary">Available Today</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• 4.9 ★ (34)</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">98% Match</span>
+</div>
+</div>
+<!-- Bio -->
+<p class="mt-space-md font-body-md text-body-md text-on-surface-variant line-clamp-2">Building scalable design systems at a fintech startup. Looking to trade UI architecture &amp; Figma mastery for Python data automation.</p>
+<!-- Complementary Match Explanation -->
+<div class="mt-space-md px-space-md py-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+<p class="font-label-sm text-label-sm text-on-surface">Complementary: You teach <span class="text-primary">Python</span> • Elena teaches <span class="text-primary">Figma</span></p>
+</div>
+<!-- Skills Offered & Wanted -->
+<div class="mt-space-md flex flex-col gap-space-sm">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Can Teach</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Figma • Expert</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">Design Systems • Adv</span>
+</div>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Wants to Learn</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">Python Basics</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">SQL</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-space-sm flex items-center gap-space-sm">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">View Profile</button>
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-colors" onclick="openExchangeModal('Elena Rostova')" type="button">Send Exchange Request</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="peer-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md" data-match="94" data-name="Marcus Vance" data-rating="4.8" data-skills="Python Machine Learning Data Science UI/UX" data-tab="recommended top-matches explore">
+<div>
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<img class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Warm professional portrait of a Black man in his late 20s wearing glasses and a crisp navy overshirt, seated in a bright contemporary workspace with indoor plants, soft diffused daylight, clean modern SaaS aesthetic with subtle mint and slate background tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy74l0Uip29Bi5j3J4VFVrexf2larnUQdu750jGk2CobPHXcss9WFrjaul96fmcOMKffrDIbYx1M4QYiFW8K6LqrdaugTa4GEvuiVUNuGHz83yI0nFOmI_xHfmdJH5JiASitvfwxadnSLAvc-kofPQ8RB6Ux3DCY-U5kIDFxjKD6-nesn2nAQ9hAB3QToK2n3MK8H4gr5d5KMuqQSPV4qC6HILIYbHOSZmCh5nVdk"/>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Marcus Vance</h3>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">ML Engineer • Toronto (Online)</p>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Weekends &amp; Eve</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• 4.8 ★ (21)</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">94% Match</span>
+</div>
+</div>
+<p class="mt-space-md font-body-md text-body-md text-on-surface-variant line-clamp-2">Helping developers transition into applied AI. Eager to learn clean interface design and storytelling for technical decks.</p>
+<div class="mt-space-md px-space-md py-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+<p class="font-label-sm text-label-sm text-on-surface">Complementary: Shared interest in <span class="text-primary">AI Product Design</span></p>
+</div>
+<div class="mt-space-md flex flex-col gap-space-sm">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Can Teach</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Python • Expert</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">PyTorch • Adv</span>
+</div>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Wants to Learn</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">UI/UX Principles</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Public Speaking</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">View Profile</button>
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-colors" onclick="openExchangeModal('Marcus Vance')" type="button">Send Exchange Request</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="peer-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md" data-match="91" data-name="Sora Takahashi" data-rating="5.0" data-skills="React TypeScript Frontend Japanese" data-tab="top-matches explore">
+<div>
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<img class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Natural candid portrait of a Japanese woman in her late 20s with a warm expression, wearing a minimalist cream linen shirt in a bright Tokyo apartment studio, soft morning light, clean modern editorial photography with subtle teal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsQugbj_GLkU06FPuWWQdLdun7KEzwynuq8jS5SbMpDcRePlHXYZX0dPWv8fvToaV9tjA7LLdhjkztdMHWvyS_GiuXVCU0s1q_cMVAtC5_Hxi1P7BZCqTSs2YD9pPEK-gntnK1bytfL9F_f-_5gzUwNZFeHeWSA-zq_2symTO9kkzSlg7m9j5h9hdOAUYM30Z2WVIyZAyNy4QFyIwc3Rk_-ZYRxFIJ4mDhBFG3amI"/>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Sora Takahashi</h3>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Staff Frontend Dev • Tokyo (Online)</p>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-primary">Available Today</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• 5.0 ★ (19)</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<span class="px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">91% Match</span>
+</div>
+</div>
+<p class="mt-space-md font-body-md text-body-md text-on-surface-variant line-clamp-2">Obsessed with web performance, TypeScript patterns, and micro-interactions. Looking to practice conversational Spanish.</p>
+<div class="mt-space-md px-space-md py-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+<p class="font-label-sm text-label-sm text-on-surface">Complementary: High-rated mentor in <span class="text-primary">React &amp; TS</span></p>
+</div>
+<div class="mt-space-md flex flex-col gap-space-sm">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Can Teach</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">TypeScript • Expert</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">React • Expert</span>
+</div>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Wants to Learn</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">Spanish B1</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Motion Design</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">View Profile</button>
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-colors" onclick="openExchangeModal('Sora Takahashi')" type="button">Send Exchange Request</button>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="peer-card bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:shadow-md transition-all flex flex-col justify-between gap-space-md" data-match="87" data-name="Mateo Silva" data-rating="4.7" data-skills="Growth Marketing SEO Copywriting Analytics" data-tab="explore recommended">
+<div>
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<img class="w-14 h-14 rounded-full object-cover shrink-0" data-alt="Approachable portrait of a Hispanic man in his early 30s with a neat beard, wearing a casual olive henley shirt in a sunlit home office, warm natural lighting, clean modern background with subtle blue-slate tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu0cKGoqdq08LWuEGaNholwDPbzEBfXxXYIq4gssN23tyEyRdx42bNMRq3a5WUiRZ5AGQnqiTTyJeLa9NcYcFVXbSIUkwcXCsbEZdfkYc9K4XqK73_gD-ibnHhP4ogd9OKFA8quFUA1lRnNSDJppxoRIooTSoi7PCw4gTP1x6gcBsXDc0kYeWR2wDyl6NciNFT8G8kf9bMKqSSd7V7gS7dsb5iShmqBwmLJHGZBGQ"/>
+<div class="min-w-0">
+<div class="flex items-center gap-space-xs">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Mateo Silva</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Growth Lead • Madrid (Hybrid)</p>
+<div class="flex items-center gap-space-xs mt-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Flexible Schedule</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• 4.7 ★ (14)</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">87% Match</span>
+</div>
+</div>
+<p class="mt-space-md font-body-md text-body-md text-on-surface-variant line-clamp-2">Scaled B2B SaaS organic traffic from 0 to 120k/mo. Happy to audit your landing page in exchange for SQL &amp; analytics tips.</p>
+<div class="mt-space-md px-space-md py-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+<p class="font-label-sm text-label-sm text-on-surface">Complementary: Active in <span class="text-primary">Async &amp; 1-on-1</span></p>
+</div>
+<div class="mt-space-md flex flex-col gap-space-sm">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Can Teach</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">SEO &amp; Growth • Adv</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface font-label-sm text-label-sm">Copywriting • Adv</span>
+</div>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Wants to Learn</p>
+<div class="flex flex-wrap gap-space-xs">
+<span class="px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">SQL Queries</span>
+<span class="px-space-sm py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Looker Studio</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center gap-space-sm">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">View Profile</button>
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-colors" onclick="openExchangeModal('Mateo Silva')" type="button">Send Exchange Request</button>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<p class="font-body-sm text-body-sm text-on-surface-variant">Page 1 of 8</p>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Previous page" class="p-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-9 h-9 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg" type="button">1</button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">2</button>
+<button class="w-9 h-9 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">3</button>
+<span class="px-space-xs text-on-surface-variant">...</span>
+<button class="w-9 h-9 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors" type="button">8</button>
+<button aria-label="Next page" class="p-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Exchange Request Toast Notification -->
+<div class="hidden fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-space-lg py-space-md rounded-xl shadow-xl flex items-center gap-space-md" id="exchangeToast">
+<span class="material-symbols-outlined text-inverse-primary">check_circle</span>
+<div>
+<p class="font-label-lg text-label-lg" id="toastTitle">Exchange Request Sent!</p>
+<p class="font-body-sm text-body-sm opacity-90" id="toastSubtitle">Your learning partner will be notified.</p>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const tabs = document.querySelectorAll('.discovery-tab');
+    const cards = document.querySelectorAll('.peer-card');
+    const searchInput = document.getElementById('peerSearchInput');
+    const visibleCount = document.getElementById('visibleCount');
+    const resetBtn = document.getElementById('resetFiltersBtn');
+    const checkboxes = document.querySelectorAll('.filter-checkbox');
+
+    let activeTab = 'explore';
+
+    function filterCards() {
+      const query = (searchInput.value || '').toLowerCase().trim();
+      let count = 0;
+
+      cards.forEach(card => {
+        const name = (card.dataset.name || '').toLowerCase();
+        const skills = (card.dataset.skills || '').toLowerCase();
+        const cardTabs = (card.dataset.tab || '').split(' ');
+
+        const matchesTab = activeTab === 'explore' || cardTabs.includes(activeTab);
+        const matchesQuery = !query || name.includes(query) || skills.includes(query);
+
+        if (matchesTab && matchesQuery) {
+          card.classList.remove('hidden');
+          count++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      visibleCount.textContent = count;
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        tab.classList.remove('text-on-surface-variant');
+        activeTab = tab.dataset.tab;
+        filterCards();
+      });
+    });
+
+    searchInput.addEventListener('input', filterCards);
+
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      checkboxes.forEach(cb => cb.checked = false);
+      activeTab = 'explore';
+      tabs[0].click();
+    });
+
+    window.openExchangeModal = function (peerName) {
+      const toast = document.getElementById('exchangeToast');
+      const title = document.getElementById('toastTitle');
+      const subtitle = document.getElementById('toastSubtitle');
+      title.textContent = 'Request Sent to ' + peerName;
+      subtitle.textContent = 'We\'ll notify you as soon as they accept.';
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3500);
+    };
+  })();
+</script></main></div></body></html>

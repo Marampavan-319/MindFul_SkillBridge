@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>SkillBridge</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface":"#0b1c30","inverse-primary":"#78d8b9","tertiary-fixed-dim":"#ffb4a7","on-primary-fixed":"#002118","surface-variant":"#d3e4fe","outline":"#6e7a74","on-primary-container":"#d1ffed","on-error":"#ffffff","on-tertiary-fixed":"#3d0602","on-tertiary":"#ffffff","primary-fixed":"#94f5d5","on-tertiary-container":"#fff2f0","tertiary":"#8d4134","primary-fixed-dim":"#78d8b9","on-error-container":"#93000a","surface-bright":"#f8f9ff","inverse-surface":"#213145","surface-container-high":"#dce9ff","error-container":"#ffdad6","on-tertiary-fixed-variant":"#783025","background":"#f8f9ff","surface-container":"#e5eeff","secondary-fixed-dim":"#4fdbc8","surface-container-lowest":"#ffffff","secondary-fixed":"#71f8e4","surface":"#f8f9ff","secondary":"#006b5f","surface-container-low":"#eff4ff","tertiary-container":"#ab584a","on-surface-variant":"#3e4944","on-secondary-fixed":"#00201c","on-secondary":"#ffffff","on-secondary-container":"#006f64","outline-variant":"#bdc9c3","tertiary-fixed":"#ffdad4","surface-tint":"#006b55","on-primary":"#ffffff","primary":"#00644f","secondary-container":"#6df5e1","on-background":"#0b1c30","surface-dim":"#cbdbf5","inverse-on-surface":"#eaf1ff","primary-container":"#087f65","on-secondary-fixed-variant":"#005048","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-primary-fixed-variant":"#00513f"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem"},"fontFamily":{"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-lg":["Inter"],"label-lg":["Inter"],"body-md":["Inter"],"display-lg-mobile":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"headline-sm":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"24px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0" id="sidebar"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/><span class="font-title-md text-title-md text-on-surface">SkillBridge</span></a><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.add('-translate-x-full')" type="button"><span class="material-symbols-outlined">close</span></button></div><nav class="flex-1 overflow-y-auto px-space-md py-space-lg space-y-space-lg" data-active-classes="bg-primary-container text-on-primary-container font-bold rounded-lg"><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Main Menu</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="discover-people" href="#"><span class="material-symbols-outlined text-[20px]">explore</span><span>Discover People</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-skills" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span>My Skills</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-exchanges" href="#"><span class="material-symbols-outlined text-[20px]">swap_horiz</span><span>My Exchanges</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="learning-sessions" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span><span>Learning Sessions</span></a><a aria-current="page" class="flex items-center justify-between px-space-sm py-space-sm transition-colors bg-primary-container text-on-primary-container font-bold rounded-lg" data-path="messages" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span><span>Messages</span></span><span class="px-space-xs py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">3</span></a><a class="flex items-center justify-between px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span>Notifications</span></span><span class="px-space-xs py-0.5 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm">5</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Community</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews-and-reputation" href="#"><span class="material-symbols-outlined text-[20px]">star_outline</span><span>Reviews &amp; Reputation</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="community" href="#"><span class="material-symbols-outlined text-[20px]">groups</span><span>Community</span></a></div></div><div><p class="px-space-sm mb-space-xs font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Personal</p><div class="space-y-space-xs"><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[20px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-and-support" href="#"><span class="material-symbols-outlined text-[20px]">help_outline</span><span>Help &amp; Support</span></a></div></div></nav></aside><div class="lg:pl-64"><header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md flex-1"><button class="lg:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full')" type="button"><span class="material-symbols-outlined">menu</span></button><div class="lg:hidden flex items-center gap-space-sm"><img alt="SkillBridge Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUi_LDR6KMj7ufARFOnWt0GTGI_86Qygw4Gy8Z7_-lTBsYQFE2E65mh2bJC14AgLf4wHPAG71IC9x4KiTcTYrlD98R2LPp_JdbJ1SAwYilv4XCyo5BFLDROF0SlQA85fCTRjgoiF8VLo1y4ou2NmchzzlhOxbAQN4Xxf1DsOdUZZD-iHnCQPpVIevYbKYM_eMHNT-BQOXAgufVXt29tcK-V1MffjChB21WqPxb2HU"/></div><div class="relative w-full max-w-md hidden sm:block"><span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search skills, peers, or sessions..." type="search"/></div></div><div class="flex items-center gap-space-sm"><a aria-label="Messages" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="messages" href="#"><span class="material-symbols-outlined text-[22px]">chat_bubble_outline</span></a><a aria-label="Notifications" class="relative p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary"></span></a><a aria-label="Settings" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span></a><div class="relative group"><button class="flex items-center gap-space-sm p-1 rounded-full hover:bg-surface-container-high transition-colors" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-[18px] text-on-surface-variant hidden sm:inline">expand_more</span></button><div class="hidden group-hover:block absolute right-0 mt-1 w-48 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_10px_25px_rgba(23,43,42,0.1)] py-space-xs z-50"><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="my-profile" href="#"><span class="material-symbols-outlined text-[18px]">person_outline</span><span>My Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-on-surface hover:bg-surface-container-high hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a><div class="my-space-xs border-t border-outline-variant"></div><a class="flex items-center gap-space-sm px-space-md py-space-sm font-body-md text-body-md text-error hover:bg-error-container hover:text-on-error-container" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span><span>Logout</span></a></div></div></div></header><main class="relative pt-16 bg-surface w-full px-space-lg"><div class="flex flex-col w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg py-space-lg">
+<!-- Left Panel: Conversations List -->
+<section class="lg:col-span-4 bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md h-[calc(100vh-8.5rem)] min-h-[540px]">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Messages</h2>
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm" id="total-unread-badge">3</span>
+</div>
+<button aria-label="New message" class="p-space-sm rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">edit_square</span>
+</button>
+</div>
+<!-- Search Input -->
+<div class="relative">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2">search</span>
+<input class="w-full pl-10 pr-space-md py-space-sm bg-surface-container-low rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container transition-colors" id="conversation-search" placeholder="Search conversations..." type="search"/>
+</div>
+<!-- Filter Tabs -->
+<div class="grid grid-cols-3 gap-space-xs p-1 bg-surface-container-low rounded-lg" role="tablist">
+<button class="filter-tab py-space-xs px-space-sm rounded-md font-label-md text-label-md bg-primary-container text-on-primary transition-colors" data-filter="all" type="button">All</button>
+<button class="filter-tab py-space-xs px-space-sm rounded-md font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-filter="unread" type="button">Unread</button>
+<button class="filter-tab py-space-xs px-space-sm rounded-md font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-filter="recent" type="button">Recent</button>
+</div>
+<!-- Conversation List -->
+<div class="flex-1 overflow-y-auto space-y-space-xs pr-1" id="conversation-list">
+<!-- Conversation 1 (Active) -->
+<button class="conv-item w-full text-left p-space-sm rounded-xl bg-surface-container-low flex items-start gap-space-sm transition-colors hover:bg-surface-container" data-conv-id="elena" data-recent="true" data-unread="2" type="button">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="Portrait of Elena Rostova, a friendly female UX designer in her late 20s with glasses and a warm smile, wearing a sage green knit sweater in a bright, sunlit modern studio, soft natural lighting, clean minimal background, editorial SaaS photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP3XBx4m7JKLagWtfMq_RiVM67klRmIgMbe2DHkerFF2pUFGN2BXiVICzRtYLEsCtmZPJ_mX12CFXVhIxkP208xVLnZHlLM6bh9__T3jRdVTuRYdQh_ecLx0oWuNrtXr6fPC0TDieXQG-NXo-ZR2462c232fPgPWmwUiUePiRTL1hQ0JNbYPiToCOskky_tmj4jzbudaHzwO8QQLsUgFyN0-85iHeZTdFofjlQbxM"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-primary-container"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface truncate">Elena Rostova</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">10:42 AM</span>
+</div>
+<div class="flex items-center justify-between gap-space-xs mt-0.5">
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">I just shared the Figma component library for our session!</p>
+<span class="unread-badge px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shrink-0">2</span>
+</div>
+</div>
+</button>
+<!-- Conversation 2 -->
+<button class="conv-item w-full text-left p-space-sm rounded-xl flex items-start gap-space-sm transition-colors hover:bg-surface-container-low" data-conv-id="marcus" data-recent="true" data-unread="1" type="button">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="Portrait of Marcus Vance, a confident male software engineer in his early 30s with short curly hair, wearing a crisp navy button-down shirt in a bright minimalist workspace, natural window light, approachable expression, modern corporate SaaS aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9o6nGFzvZpUGniewpHb6UZlhPnr6D5RKWFOlhJHZNUbrWnbua9rzbcNMPflH7Zr5Y9_0w79Wc3Ho7Ub6UXQ0pO56Kl03vrNmBaan5vixs2xTN_IQE9YtKWIxybGbCvj_tMRKxK-PsK8bKKI9zOWX6WbFpyFL4wHYqt3vGTWSQ7WXBHoCEwVVL_B6GnhL-tVXRvhYbqXQcVLoBcE0RxBxCVa2XFkXIopYfds2y0L0"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-primary-container"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface truncate">Marcus Vance</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">9:15 AM</span>
+</div>
+<div class="flex items-center justify-between gap-space-xs mt-0.5">
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Can we reschedule Thursday's React hooks walkthrough?</p>
+<span class="unread-badge px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shrink-0">1</span>
+</div>
+</div>
+</button>
+<!-- Conversation 3 -->
+<button class="conv-item w-full text-left p-space-sm rounded-xl flex items-start gap-space-sm transition-colors hover:bg-surface-container-low" data-conv-id="priya" data-recent="true" data-unread="0" type="button">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="Portrait of Priya Nair, a warm South Asian woman in her late 20s, data scientist, wearing a tailored cream blazer over a teal top, smiling gently in a bright contemporary office with soft diffused lighting, clean SaaS portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6PyTl1R_91V5rtXb8NejxjGy9uBnhwV7nnPMfBCvscaIpBTaNx1Zp90jbwdb7LEgV-XWHD2YAqtgEEXN9WODXOV_64GkYiYnZ-TtzhwhOyjdr1wcos0rHVCkcvTxsp2eosKfZxQrtEpQXhh-rWMQgmtFbYaQYg2yoeI5XMPbmE5i4EKxjrav5IHFWWEMYvBth3gix-jeX6dV7HZn0I_A5yZgAy1qvP1KJyoEmfSo"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-outline-variant"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface truncate">Priya Nair</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">Yesterday</span>
+</div>
+<div class="flex items-center justify-between gap-space-xs mt-0.5">
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Thanks for the SQL query optimization tips, super helpful.</p>
+</div>
+</div>
+</button>
+<!-- Conversation 4 -->
+<button class="conv-item w-full text-left p-space-sm rounded-xl flex items-start gap-space-sm transition-colors hover:bg-surface-container-low" data-conv-id="david" data-recent="false" data-unread="0" type="button">
+<div class="relative shrink-0">
+<img class="w-11 h-11 rounded-full object-cover" data-alt="Portrait of David Kim, an East Asian male product manager in his mid 30s wearing minimalist wire-rimmed glasses and a charcoal crewneck sweater, soft studio lighting, calm and trustworthy expression, clean light background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuC4mYhi0rSb5zV7EyoYOuaeMY_06-gc0_XD4lGn6xTOK0iy1-VB_rwPd3fweQuBV_2KAqFUVI-6hyickyCWJEedEwqFSRQzXaNQ7YD6LRpkgvg_v2itygLcfsOUJ3knZNbeL7M92dvsS79SVzN5wRxnvmhz-7qBeugNUcsbT4WQ662xW7R2SeIQBM_3QgSduj7BMs4JRcmyKenzfKAchaSmBMFJ1wJg5uRePYLjM"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-outline-variant"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface truncate">David Kim</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0">Mon</span>
+</div>
+<div class="flex items-center justify-between gap-space-xs mt-0.5">
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Let's review your product roadmap deck next week.</p>
+</div>
+</div>
+</button>
+</div>
+</section>
+<!-- Right Panel: Active Chat -->
+<section class="lg:col-span-8 bg-surface-container-lowest rounded-xl shadow-sm flex flex-col h-[calc(100vh-8.5rem)] min-h-[540px] overflow-hidden">
+<!-- Participant Header -->
+<header class="px-space-lg py-space-md bg-surface-container-low/60 flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="relative shrink-0">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of Elena Rostova, a friendly female UX designer in her late 20s with glasses and a warm smile, wearing a sage green knit sweater in a bright, sunlit modern studio, soft natural lighting, clean minimal background, editorial SaaS photography." id="active-avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2eSGP09zb_3JyrIBqBMSxmjj2P-174XAuLrCRoh2j-p7J1atkpwzb3c8AJQba92jx6uxEcTZx8lLOwPtBza8L3CZGMmHi5fmwmWYGgYSXgV3GBYfdJw62GWLfNVJlfyFgHFR6H0I6qliDnKKZesHuszXBcMGOJKwKxYZvdGLlQcZ3jC6HZjHpRbO7MM2u_P3C7Pz_3Tsb91HToHEx4yutVIxmITtjHS6QZmn06cY"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-primary-container" id="active-status-dot"></span>
+</div>
+<div class="min-w-0">
+<div class="flex flex-wrap items-center gap-space-sm">
+<h3 class="font-title-md text-title-md text-on-surface truncate" id="active-name">Elena Rostova</h3>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm" id="active-exchange-badge">Python ↔ UI/UX Design</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5" id="active-availability">Online · Usually replies in 5m</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center gap-space-xs shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">calendar_today</span>
+<span class="hidden sm:inline">Book Session</span>
+</button>
+<button aria-label="More options" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Scrollable Message History -->
+<div class="flex-1 overflow-y-auto p-space-lg space-y-space-md" id="message-history">
+<div class="flex justify-center">
+<span class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Today</span>
+</div>
+<!-- Incoming Message -->
+<div class="flex flex-col items-start gap-space-xs">
+<div class="bg-surface-container-low text-on-surface rounded-xl rounded-tl-sm px-space-md py-space-sm max-w-[80%] sm:max-w-[70%]">
+<p class="font-body-md text-body-md">Hi! Excited for our Python ↔ UI/UX Design exchange today. Are we still on for 3:00 PM?</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant px-1">10:30 AM</span>
+</div>
+<!-- Outgoing Message -->
+<div class="flex flex-col items-end gap-space-xs">
+<div class="bg-primary-container text-on-primary rounded-xl rounded-tr-sm px-space-md py-space-sm max-w-[80%] sm:max-w-[70%]">
+<p class="font-body-md text-body-md">Yes, 3:00 PM works great! I've prepared a few pandas data-cleaning exercises for you.</p>
+</div>
+<div class="flex items-center gap-space-xs px-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">10:34 AM</span>
+<span class="material-symbols-outlined text-[16px] text-primary">done_all</span>
+</div>
+</div>
+<!-- Incoming Message -->
+<div class="flex flex-col items-start gap-space-xs">
+<div class="bg-surface-container-low text-on-surface rounded-xl rounded-tl-sm px-space-md py-space-sm max-w-[80%] sm:max-w-[70%]">
+<p class="font-body-md text-body-md">Awesome! I just shared the Figma component library for our session! Feel free to duplicate it before we hop on.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant px-1">10:42 AM</span>
+</div>
+</div>
+<!-- Bottom Message Composer -->
+<form class="p-space-md bg-surface-container-low/60 flex items-center gap-space-sm" id="message-composer">
+<button aria-label="Insert emoji" class="p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[22px]">mood</span>
+</button>
+<input autocomplete="off" class="flex-1 bg-surface-container-lowest rounded-lg px-space-md py-space-sm font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none" id="message-input" placeholder="Write a message to Elena..." type="text"/>
+<button class="px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg flex items-center gap-space-xs transition-colors shrink-0" type="submit">
+<span>Send</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</section>
+</div>
+</div>
+<script>
+  (function () {
+    const conversations = {
+      elena: {
+        name: 'Elena Rostova',
+        badge: 'Python \u2194 UI/UX Design',
+        availability: 'Online \u00b7 Usually replies in 5m',
+        online: true,
+        messages: [
+          { from: 'them', text: "Hi! Excited for our Python \u2194 UI/UX Design exchange today. Are we still on for 3:00 PM?", time: '10:30 AM' },
+          { from: 'me', text: "Yes, 3:00 PM works great! I've prepared a few pandas data-cleaning exercises for you.", time: '10:34 AM', read: true },
+          { from: 'them', text: "Awesome! I just shared the Figma component library for our session! Feel free to duplicate it before we hop on.", time: '10:42 AM' }
+        ]
+      },
+      marcus: {
+        name: 'Marcus Vance',
+        badge: 'React \u2194 System Design',
+        availability: 'Online \u00b7 Active now',
+        online: true,
+        messages: [
+          { from: 'them', text: "Hey! Can we reschedule Thursday's React hooks walkthrough to Friday morning?", time: '9:15 AM' }
+        ]
+      },
+      priya: {
+        name: 'Priya Nair',
+        badge: 'SQL \u2194 Product Strategy',
+        availability: 'Offline \u00b7 Last seen yesterday',
+        online: false,
+        messages: [
+          { from: 'me', text: "Here are the indexing notes we discussed!", time: 'Yesterday', read: true },
+          { from: 'them', text: "Thanks for the SQL query optimization tips, super helpful.", time: 'Yesterday' }
+        ]
+      },
+      david: {
+        name: 'David Kim',
+        badge: 'Roadmapping \u2194 TypeScript',
+        availability: 'Offline \u00b7 Last seen Mon',
+        online: false,
+        messages: [
+          { from: 'them', text: "Let's review your product roadmap deck next week.", time: 'Mon' }
+        ]
+      }
+    };
+
+    let activeId = 'elena';
+    const historyEl = document.getElementById('message-history');
+    const nameEl = document.getElementById('active-name');
+    const badgeEl = document.getElementById('active-exchange-badge');
+    const availEl = document.getElementById('active-availability');
+    const statusDotEl = document.getElementById('active-status-dot');
+    const inputEl = document.getElementById('message-input');
+    const composerEl = document.getElementById('message-composer');
+    const searchEl = document.getElementById('conversation-search');
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const convItems = document.querySelectorAll('.conv-item');
+
+    function renderMessages(id) {
+      const conv = conversations[id];
+      if (!conv) return;
+      nameEl.textContent = conv.name;
+      badgeEl.textContent = conv.badge;
+      availEl.textContent = conv.availability;
+      statusDotEl.className = 'absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full ' + (conv.online ? 'bg-primary-container' : 'bg-outline-variant');
+      inputEl.placeholder = 'Write a message to ' + conv.name.split(' ')[0] + '...';
+
+      let html = '<div class="flex justify-center"><span class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Today</span></div>';
+      conv.messages.forEach(function (m) {
+        if (m.from === 'them') {
+          html += '<div class="flex flex-col items-start gap-space-xs">' +
+            '<div class="bg-surface-container-low text-on-surface rounded-xl rounded-tl-sm px-space-md py-space-sm max-w-[80%] sm:max-w-[70%]">' +
+            '<p class="font-body-md text-body-md">' + m.text + '</p></div>' +
+            '<span class="font-label-sm text-label-sm text-on-surface-variant px-1">' + m.time + '</span></div>';
+        } else {
+          html += '<div class="flex flex-col items-end gap-space-xs">' +
+            '<div class="bg-primary-container text-on-primary rounded-xl rounded-tr-sm px-space-md py-space-sm max-w-[80%] sm:max-w-[70%]">' +
+            '<p class="font-body-md text-body-md">' + m.text + '</p></div>' +
+            '<div class="flex items-center gap-space-xs px-1">' +
+            '<span class="font-label-sm text-label-sm text-on-surface-variant">' + m.time + '</span>' +
+            '<span class="material-symbols-outlined text-[16px] text-primary">done_all</span></div></div>';
+        }
+      });
+      historyEl.innerHTML = html;
+      historyEl.scrollTop = historyEl.scrollHeight;
+    }
+
+    convItems.forEach(function (item) {
+      item.addEventListener('click', function () {
+        convItems.forEach(function (el) { el.classList.remove('bg-surface-container-low'); });
+        item.classList.add('bg-surface-container-low');
+        const badge = item.querySelector('.unread-badge');
+        if (badge) badge.remove();
+        item.dataset.unread = '0';
+        activeId = item.dataset.convId;
+        renderMessages(activeId);
+      });
+    });
+
+    filterTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        filterTabs.forEach(function (t) {
+          t.classList.remove('bg-primary-container', 'text-on-primary');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.classList.add('bg-primary-container', 'text-on-primary');
+        tab.classList.remove('text-on-surface-variant');
+        const filter = tab.dataset.filter;
+        convItems.forEach(function (item) {
+          if (filter === 'all') item.classList.remove('hidden');
+          else if (filter === 'unread') item.classList.toggle('hidden', item.dataset.unread === '0');
+          else if (filter === 'recent') item.classList.toggle('hidden', item.dataset.recent !== 'true');
+        });
+      });
+    });
+
+    searchEl.addEventListener('input', function () {
+      const q = searchEl.value.toLowerCase();
+      convItems.forEach(function (item) {
+        const text = item.textContent.toLowerCase();
+        item.classList.toggle('hidden', !text.includes(q));
+      });
+    });
+
+    composerEl.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const text = inputEl.value.trim();
+      if (!text) return;
+      conversations[activeId].messages.push({ from: 'me', text: text, time: 'Just now', read: true });
+      inputEl.value = '';
+      renderMessages(activeId);
+    });
+  })();
+</script></main></div></body></html>
